@@ -29985,3 +29985,5 @@
 {"level":"info","actor":"web","action":"page.view","target":"/templates","detail":"/templates","result":"success","id":"mwz24mr9-170","ts":"2026-11-27T14:08:56.373Z"}
 {"level":"info","actor":"naxie","action":"job.insights:general-task","target":"general-task","detail":"Anything else (ad-hoc task)","jobId":"a2b85f5b-93be-49a4-adab-e6af9350d4c2","result":"success","id":"mwz26t3j-171","ts":"2026-11-27T14:10:37.903Z"}
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"Anything else (ad-hoc task)","detail":"","jobId":"a2b85f5b-93be-49a4-adab-e6af9350d4c2","result":"success","id":"mwz26t3q-172","ts":"2026-11-27T14:10:37.910Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mwz49i2r-173","ts":"2026-11-27T15:08:42.819Z"}
+{"level":"info","actor":"scheduler","action":"extension.healthCheck","target":"all-ok","detail":"all 3 core + 3 integrations ok in 4228ms","result":"success","id":"mwz49lc9-174","ts":"2026-11-27T15:08:47.049Z"}
