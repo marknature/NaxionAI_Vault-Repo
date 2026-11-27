@@ -29983,3 +29983,5 @@
 {"level":"info","actor":"scheduler","action":"org_task.active","target":"Anything else (ad-hoc task)","detail":"","jobId":"a2b85f5b-93be-49a4-adab-e6af9350d4c2","result":"pending","id":"mwz24h3j-168","ts":"2026-11-27T14:08:49.039Z"}
 {"level":"info","actor":"web","action":"page.view","target":"/templates","detail":"/templates","result":"success","id":"mwz24mr2-169","ts":"2026-11-27T14:08:56.366Z"}
 {"level":"info","actor":"web","action":"page.view","target":"/templates","detail":"/templates","result":"success","id":"mwz24mr9-170","ts":"2026-11-27T14:08:56.373Z"}
+{"level":"info","actor":"naxie","action":"job.insights:general-task","target":"general-task","detail":"Anything else (ad-hoc task)","jobId":"a2b85f5b-93be-49a4-adab-e6af9350d4c2","result":"success","id":"mwz26t3j-171","ts":"2026-11-27T14:10:37.903Z"}
+{"level":"info","actor":"scheduler","action":"org_task.done","target":"Anything else (ad-hoc task)","detail":"","jobId":"a2b85f5b-93be-49a4-adab-e6af9350d4c2","result":"success","id":"mwz26t3q-172","ts":"2026-11-27T14:10:37.910Z"}
