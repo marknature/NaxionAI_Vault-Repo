@@ -9920,6 +9920,34 @@
       "updatedAt": "2026-11-27T05:32:50.116Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "5aa9d3f6-c71c-49ba-90e9-6f3e36746494",
+      "role": "scheduler",
+      "title": "Daily briefing",
+      "detail": "Daily briefing",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "2b9355dd-b2bb-468c-96ef-31d5d040807a",
+      "createdAt": "2026-11-27T05:45:25.168Z",
+      "updatedAt": "2026-11-27T05:46:33.739Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "53d9d569-b31f-444e-9fdd-c80278eaa571",
+      "role": "scheduler",
+      "title": "Africa AI news — BREAKING",
+      "detail": "Africa AI news — BREAKING",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "bda712ed-4ca1-4345-adc2-a887765d1af3",
+      "createdAt": "2026-11-27T06:00:19.300Z",
+      "updatedAt": "2026-11-27T06:02:17.760Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
