@@ -5077,3 +5077,4 @@
 {"id":"openrouter","ok":false,"detail":"This operation was aborted","latencyMs":4022,"ts":"2026-11-26T22:11:57.639Z"}
 {"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":4022,"ts":"2026-11-26T22:11:57.645Z"}
 {"id":"supabase","ok":false,"detail":"The operation was aborted due to timeout","latencyMs":4020,"ts":"2026-11-26T22:11:57.647Z"}
+{"id":"supabase","ok":false,"detail":"The operation was aborted due to timeout","latencyMs":4648,"ts":"2026-11-26T23:35:29.024Z"}
