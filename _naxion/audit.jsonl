@@ -29944,3 +29944,6 @@
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mwyuogh7-129","ts":"2026-11-27T10:40:24.427Z"}
 {"level":"info","actor":"scheduler","action":"extension.healthCheck","target":"all-ok","detail":"all 3 core + 3 integrations ok in 3380ms","result":"success","id":"mwyuojce-130","ts":"2026-11-27T10:40:28.142Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mwyxud9d-131","ts":"2026-11-27T12:08:59.041Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:1 alert:0","detail":"core fails: supabase:The operation was aborted due to timeout | alerts: ","result":"failure","id":"mwyxupk6-132","ts":"2026-11-27T12:09:14.982Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mwyzz6e6-133","ts":"2026-11-27T13:08:42.654Z"}
+{"level":"info","actor":"scheduler","action":"extension.healthCheck","target":"all-ok","detail":"all 3 core + 3 integrations ok in 3188ms","result":"success","id":"mwyzz8ur-134","ts":"2026-11-27T13:08:45.843Z"}
