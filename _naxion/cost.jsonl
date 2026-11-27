@@ -3887,3 +3887,4 @@
 {"jobId":"adhoc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":1233,"outputTokens":808,"costUsd":0,"ts":"2026-11-26T18:13:09.465Z"}
 {"jobId":"persona-schedule-28facfee","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":9060,"outputTokens":521,"costUsd":0,"ts":"2026-11-27T05:00:36.560Z"}
 {"jobId":"adhoc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":6487,"outputTokens":1038,"costUsd":0,"ts":"2026-11-27T05:04:27.732Z"}
+{"jobId":"d84579e7-28f8-43c5-b20d-cc4100300e94","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"none","inputTokens":2949,"outputTokens":4437,"costUsd":0,"ts":"2026-11-27T05:32:49.178Z"}
