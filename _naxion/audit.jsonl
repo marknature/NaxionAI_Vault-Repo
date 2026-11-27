@@ -29991,3 +29991,5 @@
 {"level":"info","actor":"scheduler","action":"org_task.active","target":"Evening AI recap — daily","detail":"","jobId":"8a70281a-4231-4a7b-ae5b-3169d94892aa","result":"pending","id":"mwz63naj-176","ts":"2026-11-27T16:00:08.875Z"}
 {"level":"info","actor":"naxie","action":"job.operations:evening-recap","target":"evening-recap","detail":"Evening AI recap — daily","jobId":"8a70281a-4231-4a7b-ae5b-3169d94892aa","result":"success","id":"mwz65rqi-177","ts":"2026-11-27T16:01:47.946Z"}
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"Evening AI recap — daily","detail":"","jobId":"8a70281a-4231-4a7b-ae5b-3169d94892aa","result":"success","id":"mwz65rql-178","ts":"2026-11-27T16:01:47.949Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mwz6enuu-179","ts":"2026-11-27T16:08:42.822Z"}
+{"level":"info","actor":"scheduler","action":"extension.healthCheck","target":"all-ok","detail":"all 3 core + 3 integrations ok in 3194ms","result":"success","id":"mwz6eqbl-180","ts":"2026-11-27T16:08:46.017Z"}
