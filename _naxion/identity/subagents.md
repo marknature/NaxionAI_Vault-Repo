@@ -1,7 +1,7 @@
 ---
 type: identity
 role: subagent-roster
-updated: 2026-11-28T20:12:46.818Z
+updated: 2026-11-28T21:48:22.980Z
 count: 15
 ---
 
