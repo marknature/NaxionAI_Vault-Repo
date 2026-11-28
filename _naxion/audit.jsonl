@@ -30036,3 +30036,5 @@
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mwzzf0v2-221","ts":"2026-11-28T05:40:48.542Z"}
 {"level":"info","actor":"scheduler","action":"org_task.created","target":"Daily briefing","detail":"Daily briefing","jobId":"82174dc2-423e-4045-8de4-994cd13a0bb0","result":"success","id":"mwzzkl6s-222","ts":"2026-11-28T05:45:08.164Z"}
 {"level":"info","actor":"scheduler","action":"org_task.active","target":"Daily briefing","detail":"","jobId":"82174dc2-423e-4045-8de4-994cd13a0bb0","result":"pending","id":"mwzzkl6w-223","ts":"2026-11-28T05:45:08.168Z"}
+{"level":"info","actor":"naxie","action":"job.operations:daily-briefing","target":"daily-briefing","detail":"Daily briefing","jobId":"82174dc2-423e-4045-8de4-994cd13a0bb0","result":"success","id":"mwzzmb2q-224","ts":"2026-11-28T05:46:28.370Z"}
+{"level":"info","actor":"scheduler","action":"org_task.done","target":"Daily briefing","detail":"","jobId":"82174dc2-423e-4045-8de4-994cd13a0bb0","result":"success","id":"mwzzmb2v-225","ts":"2026-11-28T05:46:28.375Z"}
