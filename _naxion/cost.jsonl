@@ -3962,3 +3962,5 @@
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"balanced","inputTokens":0,"outputTokens":0,"costUsd":0,"ts":"2026-11-28T09:34:20.417Z","ok":false,"error":"This operation was aborted"}
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":306,"outputTokens":230,"costUsd":0,"ts":"2026-11-28T09:35:13.298Z"}
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":784,"outputTokens":117,"costUsd":0,"ts":"2026-11-28T09:37:20.047Z"}
+{"jobId":"persona-schedule-5994ab86","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":0,"outputTokens":0,"costUsd":0,"ts":"2026-11-28T11:22:17.592Z","ok":false,"error":"This operation was aborted"}
+{"jobId":"persona-schedule-5994ab86","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":7027,"outputTokens":202,"costUsd":0,"ts":"2026-11-28T11:29:09.370Z"}
