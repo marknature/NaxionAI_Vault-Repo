@@ -30103,3 +30103,8 @@
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"Evening AI recap — daily","detail":"","jobId":"45681f77-ecb7-48f0-9021-1af61604f4ed","result":"success","id":"mx0lk4ca-288","ts":"2026-11-28T16:00:37.882Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx0mf7qm-289","ts":"2026-11-28T16:24:48.622Z"}
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:2","detail":"core fails:  | alerts: openrouter,supabase","result":"failure","id":"mx0mfan5-290","ts":"2026-11-28T16:24:52.385Z"}
+{"level":"info","actor":"web","action":"page.view","target":"/my-work","detail":"/my-work","result":"success","id":"mx0ohn17-291","ts":"2026-11-28T17:22:40.987Z"}
+{"level":"info","actor":"web","action":"page.view","target":"/my-work","detail":"/my-work","result":"success","id":"mx0ohn1q-292","ts":"2026-11-28T17:22:41.006Z"}
+{"level":"info","actor":"scheduler","action":"org_task.created","target":"Anything else (ad-hoc task)","detail":"Anything else (ad-hoc task)","jobId":"c2a233de-0dff-43c4-93ed-d1308fa29a7c","result":"success","id":"mx0ohp5b-293","ts":"2026-11-28T17:22:43.727Z"}
+{"level":"info","actor":"scheduler","action":"org_task.active","target":"Anything else (ad-hoc task)","detail":"","jobId":"c2a233de-0dff-43c4-93ed-d1308fa29a7c","result":"pending","id":"mx0ohp5j-294","ts":"2026-11-28T17:22:43.735Z"}
+{"level":"info","actor":"web","action":"page.view","target":"/my-finances","detail":"/my-finances","result":"success","id":"mx0ohwco-295","ts":"2026-11-28T17:22:53.064Z"}
