@@ -5,11 +5,6 @@
   "url": "https://firebasehybridaihackathon.devpost.com/?ref_content=online-hackathons&ref_feature=challenge&ref_medium=artificial-intelligence-channel"
  },
  {
-  "name": "ZimHack 2026",
-  "deadline": "2026-11-20",
-  "url": "https://zimhack.zimtech.org/"
- },
- {
   "name": "Global Devpost Hackathon - Africa Innovation Challenge",
   "deadline": "2026-11-21",
   "url": "https://devpost.com/africa-innovation-challenge"
@@ -38,5 +33,10 @@
   "name": "Build with AI - Google Developer Groups GGITS",
   "deadline": "2026-11-27",
   "url": "https://buildwithai.devpost.com/"
+ },
+ {
+  "name": "TOP PICK: Starfield Labs (lablab.ai) — gateway to live AI hackathons with sponsor prizes; new challenges drop weekly",
+  "deadline": "2026-11-28",
+  "url": "https://lablab.ai"
  }
 ]
