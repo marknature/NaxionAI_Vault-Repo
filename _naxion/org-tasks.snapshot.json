@@ -10038,12 +10038,26 @@
       "role": "scheduler",
       "title": "Daily briefing",
       "detail": "Daily briefing",
-      "status": "active",
+      "status": "done",
       "priority": "normal",
       "linkedTaskIds": [],
       "jobId": "82174dc2-423e-4045-8de4-994cd13a0bb0",
       "createdAt": "2026-11-28T05:45:08.090Z",
-      "updatedAt": "2026-11-28T05:45:08.165Z",
+      "updatedAt": "2026-11-28T05:46:28.371Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "3242b979-382b-4147-b28b-87477c71d690",
+      "role": "scheduler",
+      "title": "Africa AI news — BREAKING",
+      "detail": "Africa AI news — BREAKING",
+      "status": "blocked",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "b29b34f2-43b2-4069-ade3-76f1fc44f838",
+      "createdAt": "2026-11-28T06:00:09.884Z",
+      "updatedAt": "2026-11-28T06:09:00.722Z",
       "createdBy": "daemon",
       "progressPct": 0
     }
