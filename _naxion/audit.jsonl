@@ -30110,3 +30110,5 @@
 {"level":"info","actor":"web","action":"page.view","target":"/my-finances","detail":"/my-finances","result":"success","id":"mx0ohwco-295","ts":"2026-11-28T17:22:53.064Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx0okdmj-296","ts":"2026-11-28T17:24:48.763Z"}
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:2","detail":"core fails:  | alerts: openrouter,supabase","result":"failure","id":"mx0okipo-297","ts":"2026-11-28T17:24:55.356Z"}
+{"level":"info","actor":"naxie","action":"job.insights:general-task","target":"general-task","detail":"Anything else (ad-hoc task)","jobId":"c2a233de-0dff-43c4-93ed-d1308fa29a7c","result":"success","id":"mx0oljdb-298","ts":"2026-11-28T17:25:42.863Z"}
+{"level":"info","actor":"scheduler","action":"org_task.done","target":"Anything else (ad-hoc task)","detail":"","jobId":"c2a233de-0dff-43c4-93ed-d1308fa29a7c","result":"success","id":"mx0oljdi-299","ts":"2026-11-28T17:25:42.870Z"}

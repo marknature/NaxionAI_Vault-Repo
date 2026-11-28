@@ -1,12 +1,12 @@
 {
-  "totalFlags": 77,
+  "totalFlags": 78,
   "upvotes": 49,
-  "downvotes": 28,
-  "rate": 0.6363636363636364,
+  "downvotes": 29,
+  "rate": 0.6282051282051282,
   "topCategories": [
     {
       "category": "accuracy",
-      "count": 50
+      "count": 51
     },
     {
       "category": "other",
@@ -14,6 +14,23 @@
     }
   ],
   "recentFlags": [
+    {
+      "jobId": "c2a233de-0dff-43c4-93ed-d1308fa29a7c",
+      "rating": "down",
+      "score": 0.62,
+      "category": "accuracy",
+      "template": "general-task",
+      "taskKind": "insights:general-task",
+      "axes": {
+        "factuality_risk": 0.1,
+        "citation_coverage": 0.8,
+        "persona_fit": 0.4,
+        "prompt_alignment": 0.1
+      },
+      "note": "auto · quality.check",
+      "source": "auto",
+      "ts": "2026-11-28T17:25:42.875Z"
+    },
     {
       "jobId": "82174dc2-423e-4045-8de4-994cd13a0bb0",
       "rating": "up",
@@ -336,24 +353,6 @@
       "note": "auto · quality.check",
       "source": "auto",
       "ts": "2026-11-08T05:45:28.603Z"
-    },
-    {
-      "jobId": "6e19790f-823a-4859-9ac4-6c67eee54974",
-      "rating": "up",
-      "score": 0.89,
-      "category": "accuracy",
-      "persona": "Researcher",
-      "template": "general-task",
-      "taskKind": "insights:general-task",
-      "axes": {
-        "factuality_risk": 0.1,
-        "citation_coverage": 0.7142857142857143,
-        "persona_fit": 1,
-        "prompt_alignment": 1
-      },
-      "note": "auto · quality.check",
-      "source": "auto",
-      "ts": "2026-11-06T16:29:55.180Z"
     }
   ]
 }
