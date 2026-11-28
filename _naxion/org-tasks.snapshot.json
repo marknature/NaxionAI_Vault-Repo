@@ -10115,6 +10115,20 @@
       "updatedAt": "2026-11-28T16:00:37.877Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "68fbec00-d809-4a4c-8ad2-95029fc21e58",
+      "role": "scheduler",
+      "title": "Anything else (ad-hoc task)",
+      "detail": "Anything else (ad-hoc task)",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "c2a233de-0dff-43c4-93ed-d1308fa29a7c",
+      "createdAt": "2026-11-28T17:22:43.720Z",
+      "updatedAt": "2026-11-28T17:25:42.863Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
