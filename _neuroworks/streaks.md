@@ -1,6 +1,6 @@
 ---
 type: habit-streaks
-updated: 2026-11-27T04:04:14.301Z
+updated: 2026-11-28T04:00:10.170Z
 current_streak: 0
 longest_streak: 0
 weekly_avg: 0%
@@ -16,6 +16,7 @@ weekly_avg: 0%
 
 | Date | Scheduled / Due | Completed | Completion Rate | Status |
 |---|---|---|---|---|
+| 2026-11-28 | 0 | 0 | 0% | ⚪ Off-day |
 | 2026-11-27 | 0 | 0 | 0% | ⚪ Off-day |
 | 2026-11-26 | 0 | 0 | 0% | ⚪ Off-day |
 | 2026-11-25 | 0 | 0 | 0% | ⚪ Off-day |
@@ -29,7 +30,6 @@ weekly_avg: 0%
 | 2026-11-17 | 0 | 0 | 0% | ⚪ Off-day |
 | 2026-11-16 | 0 | 0 | 0% | ⚪ Off-day |
 | 2026-11-15 | 0 | 0 | 0% | ⚪ Off-day |
-| 2026-11-14 | 0 | 0 | 0% | ⚪ Off-day |
 
 ---
 *Auto-synced by Naxie Focus Streaks daemon.*
