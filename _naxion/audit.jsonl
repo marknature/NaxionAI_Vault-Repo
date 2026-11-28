@@ -30177,3 +30177,6 @@
 {"level":"info","actor":"web","action":"page.view","target":"/business-finance","detail":"/business-finance","result":"success","id":"mx0qgk6a-32","ts":"2026-11-28T18:17:49.858Z"}
 {"level":"info","actor":"web","action":"page.view","target":"/business-finance","detail":"/business-finance","result":"success","id":"mx0qgk6i-33","ts":"2026-11-28T18:17:49.866Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx0s10q2-34","ts":"2026-11-28T19:01:44.042Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:2 alert:1","detail":"core fails: openrouter:This operation was aborted | supabase:The operation was aborted due to timeout | alerts: supabase","result":"failure","id":"mx0s19ym-35","ts":"2026-11-28T19:01:56.014Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx0u66hb-36","ts":"2026-11-28T20:01:44.015Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mx0u69ff-37","ts":"2026-11-28T20:01:47.835Z"}
