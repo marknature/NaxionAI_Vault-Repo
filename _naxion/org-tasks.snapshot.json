@@ -10060,6 +10060,19 @@
       "updatedAt": "2026-11-28T06:09:00.722Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "112f756a-a2f8-4884-8f3a-3cd33d85a9c1",
+      "role": "admin",
+      "title": "Innovation Scan: Model reliability — model-reliability:llama3.1:8b-instruct-q4_K_M",
+      "detail": "\"llama3.1:8b-instruct-q4_K_M\" failed 33% of calls in the last 7d (9/27) — still failing as of 2026-11-27T16:14:40.297Z\n\nLocal Ollama lane: \"llama3.1:8b-instruct-q4_K_M\" is unavailable or broken on this machine (last error: fetch failed). Check `ollama list` / `ollama pull llama3.1:8b-instruct-q4_K_M` and the runner's model id. switch_model will NOT fix this — it only re-points remote provider tiers.\n\nEvidence: cost.jsonl 2026-11-21..now: model=\"llama3.1:8b-instruct-q4_K_M\" backend=ollama calls=27 failed=9 failureRate=0.33 lastFailureAt=2026-11-27T16:14:40.297Z lastError=fetch failed",
+      "status": "backlog",
+      "priority": "high",
+      "linkedTaskIds": [],
+      "createdAt": "2026-11-28T09:37:20.186Z",
+      "updatedAt": "2026-11-28T09:37:20.186Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
