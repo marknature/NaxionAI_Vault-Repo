@@ -30101,3 +30101,5 @@
 {"level":"info","actor":"scheduler","action":"org_task.active","target":"Evening AI recap — daily","detail":"","jobId":"45681f77-ecb7-48f0-9021-1af61604f4ed","result":"pending","id":"mx0ljih5-286","ts":"2026-11-28T16:00:09.545Z"}
 {"level":"info","actor":"naxie","action":"job.operations:evening-recap","target":"evening-recap","detail":"Evening AI recap — daily","jobId":"45681f77-ecb7-48f0-9021-1af61604f4ed","result":"success","id":"mx0lk4c4-287","ts":"2026-11-28T16:00:37.876Z"}
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"Evening AI recap — daily","detail":"","jobId":"45681f77-ecb7-48f0-9021-1af61604f4ed","result":"success","id":"mx0lk4ca-288","ts":"2026-11-28T16:00:37.882Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx0mf7qm-289","ts":"2026-11-28T16:24:48.622Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:2","detail":"core fails:  | alerts: openrouter,supabase","result":"failure","id":"mx0mfan5-290","ts":"2026-11-28T16:24:52.385Z"}
