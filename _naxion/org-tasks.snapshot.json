@@ -10283,38 +10283,13 @@
       "role": "improver",
       "title": "Fix or replace OpenClaw MCP server (exited code 1)",
       "detail": "OpenClaw MCP shows lastError='MCP server exited (code 1)' — server unavailable. This removes a registered capability from the agent's toolset.\n\nHow we'll implement it:\n1. Check OpenClaw logs at D:/Aiia/Systems/NaxionAI-Powered-by-Neuroworks/naxionai/server/mcp/openclaw-mcp.log\n2. Restart with correct config or reinstall via 'openclaw mcp serve'\n3. If unmaintained, remove from registered servers and document replacement",
-      "status": "waiting-on-approval",
+      "status": "done",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-11-29T08:07:36.565Z",
-      "updatedAt": "2026-11-29T08:07:36.568Z",
+      "updatedAt": "2026-11-29T11:52:06.386Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Register an MCP server (starts disabled until you enable it): Fix or replace OpenClaw MCP server (exited code 1)",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "mcp",
-          "title": "Fix or replace OpenClaw MCP server (exited code 1)",
-          "why": "OpenClaw MCP shows lastError='MCP server exited (code 1)' — server unavailable. This removes a registered capability from the agent's toolset.",
-          "implementation": [
-            "Check OpenClaw logs at D:/Aiia/Systems/NaxionAI-Powered-by-Neuroworks/naxionai/server/mcp/openclaw-mcp.log",
-            "Restart with correct config or reinstall via 'openclaw mcp serve'",
-            "If unmaintained, remove from registered servers and document replacement"
-          ],
-          "effort": "S",
-          "payload": {
-            "label": "OpenClaw",
-            "command": "openclaw",
-            "args": [
-              "mcp",
-              "serve"
-            ]
-          },
-          "reviewDate": "2026-11-29"
-        },
-        "requestedAt": "2026-11-29T08:07:36.568Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "c8c951ab-f6ce-4648-8671-cd1b49349706",
@@ -10358,36 +10333,13 @@
       "role": "improver",
       "title": "Stabilize evening-recap: add output validation and timeout",
       "detail": "evening-recap highly variable: 2606s (11/22), 25s (11/24), 99s (11/26), aborted (11/22). Prior proposal 'Add output validation to evening-recap template' is active. Needs both validation and max-duration guard.\n\nHow we'll implement it:\n1. Add 10-minute timeout to evening-recap template\n2. Implement output schema validation (required sections, non-empty)\n3. Add retry-on-validation-failure (max 1 retry with adjusted prompt)",
-      "status": "waiting-on-approval",
+      "status": "active",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-11-29T08:07:36.576Z",
-      "updatedAt": "2026-11-29T08:07:36.580Z",
+      "updatedAt": "2026-11-29T11:52:03.724Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Draft a code change for review: Stabilize evening-recap: add output validation and timeout (the diff comes back as its own approval)",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "code",
-          "title": "Stabilize evening-recap: add output validation and timeout",
-          "why": "evening-recap highly variable: 2606s (11/22), 25s (11/24), 99s (11/26), aborted (11/22). Prior proposal 'Add output validation to evening-recap template' is active. Needs both validation and max-duration guard.",
-          "implementation": [
-            "Add 10-minute timeout to evening-recap template",
-            "Implement output schema validation (required sections, non-empty)",
-            "Add retry-on-validation-failure (max 1 retry with adjusted prompt)"
-          ],
-          "effort": "S",
-          "payload": {
-            "files": [
-              "templates/evening-recap.yaml",
-              "server/template-executor.ts"
-            ]
-          },
-          "reviewDate": "2026-11-29"
-        },
-        "requestedAt": "2026-11-29T08:07:36.579Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "01d2c72e-cd75-4155-9ae3-f33889aae5f2",
@@ -10472,40 +10424,13 @@
       "role": "improver",
       "title": "Capture notes for Africa AI governance terminology to improve grounding",
       "detail": "Prior proposal 'Capture notes for missing AI/Africa terminology' is active. Innovation scans focus on Africa AI governance. Better vault coverage of domain terms will improve RAG grounding for factuality verifier.\n\nHow we'll implement it:\n1. Run search-brain for 'Africa AI governance', 'AU AI strategy', 'Smart Africa', 'AfCFTA digital protocol'\n2. For each missing concept, use add-note to capture definition + source URL\n3. Schedule weekly re-embed of Africa corpus",
-      "status": "waiting-on-approval",
+      "status": "active",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-11-29T08:07:36.595Z",
-      "updatedAt": "2026-11-29T08:07:36.598Z",
+      "updatedAt": "2026-11-29T11:52:05.514Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Improve retrieval: Capture notes for Africa AI governance terminology to improve grounding",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "retrieval",
-          "title": "Capture notes for Africa AI governance terminology to improve grounding",
-          "why": "Prior proposal 'Capture notes for missing AI/Africa terminology' is active. Innovation scans focus on Africa AI governance. Better vault coverage of domain terms will improve RAG grounding for factuality verifier.",
-          "implementation": [
-            "Run search-brain for 'Africa AI governance', 'AU AI strategy', 'Smart Africa', 'AfCFTA digital protocol'",
-            "For each missing concept, use add-note to capture definition + source URL",
-            "Schedule weekly re-embed of Africa corpus"
-          ],
-          "effort": "S",
-          "payload": {
-            "action": "capture-notes",
-            "topics": [
-              "Africa AI governance",
-              "AU AI strategy",
-              "Smart Africa",
-              "AfCFTA digital protocol",
-              "African Union Data Policy Framework"
-            ]
-          },
-          "reviewDate": "2026-11-29"
-        },
-        "requestedAt": "2026-11-29T08:07:36.598Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "56adce9c-9806-4f91-997f-3a8f6726d6e3",
