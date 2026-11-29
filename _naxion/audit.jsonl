@@ -30481,3 +30481,5 @@
 {"level":"info","actor":"web","action":"page.view","target":"/naxie","detail":"/naxie","result":"success","id":"mx1sh8uy-6","ts":"2026-11-29T12:02:07.258Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx1uk0ki-7","ts":"2026-11-29T13:00:15.714Z"}
 {"level":"info","actor":"scheduler","action":"extension.healthCheck","target":"all-ok","detail":"all 3 core + 3 integrations ok in 4871ms","result":"success","id":"mx1uk4by-8","ts":"2026-11-29T13:00:20.590Z"}
+{"level":"info","actor":"improver","action":"org_task.nudge","target":"Parallelize 7 morning news/briefing scans into 2 staggered waves","detail":"5 waiting","result":"success","id":"mx1ur5wm-1","ts":"2026-11-29T13:05:49.222Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx1ur614-2","ts":"2026-11-29T13:05:49.384Z"}
