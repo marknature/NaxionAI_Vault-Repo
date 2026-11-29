@@ -30262,3 +30262,6 @@
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mx16uw1q-13","ts":"2026-11-29T01:56:52.286Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx18zzak-14","ts":"2026-11-29T02:56:49.004Z"}
 {"level":"info","actor":"scheduler","action":"extension.healthCheck","target":"all-ok","detail":"all 3 core + 3 integrations ok in 4109ms","result":"success","id":"mx1902gr-15","ts":"2026-11-29T02:56:53.115Z"}
+{"level":"info","actor":"pigeon","action":"pigeon.night_shift","target":"pigeon","detail":"ok; finance:ok, tech:ok, business:ok, schedules:ok, personal:ok; delivery:voice; llm:0 calls $0","result":"success","id":"mx1aa4nq-16","ts":"2026-11-29T03:32:42.134Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx1b5520-17","ts":"2026-11-29T03:56:48.984Z"}
+{"level":"info","actor":"scheduler","action":"extension.healthCheck","target":"all-ok","detail":"all 3 core + 3 integrations ok in 3290ms","result":"success","id":"mx1b57lg-18","ts":"2026-11-29T03:56:52.276Z"}
