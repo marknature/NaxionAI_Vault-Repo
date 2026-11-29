@@ -10205,78 +10205,26 @@
       "role": "improver",
       "title": "Add timeout guard to general-task template (max 30 min)",
       "detail": "general-task ran 16,203s (4.5h) on 11/26 and 8,075s on 11/24 before SIGINT abort — no timeout exists. Daily reflections 11/24 and 11/26 both flag this as needing a watchdog/timeout.\n\nHow we'll implement it:\n1. Edit general-task template to enforce 30-minute max execution\n2. Add graceful cancellation with partial results saved\n3. Log timeout events for observability",
-      "status": "waiting-on-approval",
+      "status": "active",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-11-29T08:07:36.552Z",
-      "updatedAt": "2026-11-29T08:07:36.556Z",
+      "updatedAt": "2026-11-29T15:07:45.615Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Draft a code change for review: Add timeout guard to general-task template (max 30 min) (the diff comes back as its own approval)",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "code",
-          "title": "Add timeout guard to general-task template (max 30 min)",
-          "why": "general-task ran 16,203s (4.5h) on 11/26 and 8,075s on 11/24 before SIGINT abort — no timeout exists. Daily reflections 11/24 and 11/26 both flag this as needing a watchdog/timeout.",
-          "implementation": [
-            "Edit general-task template to enforce 30-minute max execution",
-            "Add graceful cancellation with partial results saved",
-            "Log timeout events for observability"
-          ],
-          "effort": "S",
-          "payload": {
-            "files": [
-              "templates/general-task.yaml",
-              "server/task-runner.ts"
-            ]
-          },
-          "reviewDate": "2026-11-29"
-        },
-        "requestedAt": "2026-11-29T08:07:36.556Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "eee9b4e5-83a1-46b4-81c4-725e560e9b83",
       "role": "improver",
       "title": "Parallelize 7 morning news/briefing scans into 2 staggered waves",
       "detail": "7 tasks run sequentially 07:30-10:00 (events-competition, daily-briefing, weekly-goals, world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief) — 24 pipeline runs/day avg 64s each. Reflections 11/23, 11/25, 11/26 all recommend parallelizing to cut wall-clock time.\n\nHow we'll implement it:\n1. Wave 1 (07:30): events-competition-scan, daily-briefing, weekly-goals-briefing\n2. Wave 2 (08:00): world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief\n3. Verify no shared resource conflicts between waves",
-      "status": "waiting-on-approval",
+      "status": "done",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-11-29T08:07:36.559Z",
-      "updatedAt": "2026-11-29T08:07:36.563Z",
+      "updatedAt": "2026-11-29T15:07:26.124Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Add a new schedule: Parallelize 7 morning news/briefing scans into 2 staggered waves",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "schedule",
-          "title": "Parallelize 7 morning news/briefing scans into 2 staggered waves",
-          "why": "7 tasks run sequentially 07:30-10:00 (events-competition, daily-briefing, weekly-goals, world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief) — 24 pipeline runs/day avg 64s each. Reflections 11/23, 11/25, 11/26 all recommend parallelizing to cut wall-clock time.",
-          "implementation": [
-            "Wave 1 (07:30): events-competition-scan, daily-briefing, weekly-goals-briefing",
-            "Wave 2 (08:00): world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief",
-            "Verify no shared resource conflicts between waves"
-          ],
-          "effort": "S",
-          "payload": {
-            "name": "Morning News Wave 2",
-            "templateId": "general-task",
-            "inputs": {
-              "task": "Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief in parallel"
-            },
-            "cadence": {
-              "daysOfWeek": [],
-              "hour": 8,
-              "minute": 0
-            }
-          },
-          "reviewDate": "2026-11-29"
-        },
-        "requestedAt": "2026-11-29T08:07:36.562Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "ff424e7d-0623-4417-a868-a1a8cd984d4f",
@@ -10296,37 +10244,13 @@
       "role": "improver",
       "title": "Create factuality-verifier skill for naxie:converse and insights:general-task",
       "detail": "naxie:converse factuality 0.43 (3 runs), insights:general-task 0.64 (18 runs). Innovation scans 11/26-11/28 recommend: ground answers in cited sources (RAG), add second-pass verifier, log uncertainty scores and auto-retry low-confidence generations.\n\nHow we'll implement it:\n1. Write skill 'factuality-verifier' that takes draft answer + sources, runs verification pass\n2. Integrate into naxie:converse and general-task templates as post-generation step\n3. Add uncertainty scoring (0-1) and retry threshold (e.g., <0.7 triggers re-generation with more context)",
-      "status": "waiting-on-approval",
+      "status": "active",
       "priority": "low",
       "linkedTaskIds": [],
       "createdAt": "2026-11-29T08:07:36.570Z",
-      "updatedAt": "2026-11-29T08:07:36.573Z",
+      "updatedAt": "2026-11-29T15:10:47.370Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Track a skill/playbook to write: Create factuality-verifier skill for naxie:converse and insights:general-task",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "skill",
-          "title": "Create factuality-verifier skill for naxie:converse and insights:general-task",
-          "why": "naxie:converse factuality 0.43 (3 runs), insights:general-task 0.64 (18 runs). Innovation scans 11/26-11/28 recommend: ground answers in cited sources (RAG), add second-pass verifier, log uncertainty scores and auto-retry low-confidence generations.",
-          "implementation": [
-            "Write skill 'factuality-verifier' that takes draft answer + sources, runs verification pass",
-            "Integrate into naxie:converse and general-task templates as post-generation step",
-            "Add uncertainty scoring (0-1) and retry threshold (e.g., <0.7 triggers re-generation with more context)"
-          ],
-          "effort": "M",
-          "payload": {
-            "files": [
-              "skills/factuality-verifier.yaml",
-              "templates/naxie-converse.yaml",
-              "templates/general-task.yaml"
-            ]
-          },
-          "reviewDate": "2026-11-29"
-        },
-        "requestedAt": "2026-11-29T08:07:36.573Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "54aed2af-49e2-4ecc-9545-86ca230fddb2",
@@ -10346,78 +10270,26 @@
       "role": "improver",
       "title": "Split world-ai-news into regional sub-tasks for parallelization",
       "detail": "world-ai-news is clear outlier at 322s vs 120-175s for similar news templates (11/25 reflection). Likely pulls more sources. Reflection 11/25 suggests splitting into americas-ai-news, europe-ai-news, asia-ai-news to parallelize.\n\nHow we'll implement it:\n1. Create three new templates: americas-ai-news, europe-ai-news, asia-ai-news (copy world-ai-news with regional filters)\n2. Schedule all three at 09:00 in parallel (replaces single world-ai-news at 09:00)\n3. Add aggregator task at 09:30 to combine into single briefing",
-      "status": "waiting-on-approval",
+      "status": "done",
       "priority": "low",
       "linkedTaskIds": [],
       "createdAt": "2026-11-29T08:07:36.583Z",
-      "updatedAt": "2026-11-29T08:07:36.586Z",
+      "updatedAt": "2026-11-29T15:09:19.625Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Add a new schedule: Split world-ai-news into regional sub-tasks for parallelization",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "schedule",
-          "title": "Split world-ai-news into regional sub-tasks for parallelization",
-          "why": "world-ai-news is clear outlier at 322s vs 120-175s for similar news templates (11/25 reflection). Likely pulls more sources. Reflection 11/25 suggests splitting into americas-ai-news, europe-ai-news, asia-ai-news to parallelize.",
-          "implementation": [
-            "Create three new templates: americas-ai-news, europe-ai-news, asia-ai-news (copy world-ai-news with regional filters)",
-            "Schedule all three at 09:00 in parallel (replaces single world-ai-news at 09:00)",
-            "Add aggregator task at 09:30 to combine into single briefing"
-          ],
-          "effort": "M",
-          "payload": {
-            "name": "Americas AI News",
-            "templateId": "general-task",
-            "inputs": {
-              "task": "Fetch and summarize AI news from Americas sources only"
-            },
-            "cadence": {
-              "daysOfWeek": [],
-              "hour": 9,
-              "minute": 0
-            }
-          },
-          "reviewDate": "2026-11-29"
-        },
-        "requestedAt": "2026-11-29T08:07:36.586Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "6fb007bc-d163-4eb4-9f7b-11a5157c5180",
       "role": "improver",
       "title": "Add pipeline result caching for repeated news/briefing scans",
       "detail": "Pipeline runs 24x/day across 10 tasks (~2.4 per task), avg 64-86s each. Many scans query overlapping sources (AI news, Africa tech). Caching recent source fetches (5-10 min TTL) would cut redundant network/LLM calls.\n\nHow we'll implement it:\n1. Create 'pipeline-cache' skill with TTL-based key-value store (in-memory + disk)\n2. Wrap pipeline source-fetch steps with cache check: if cached < 10 min, return cached\n3. Instrument cache hit/miss metrics for tuning",
-      "status": "waiting-on-approval",
+      "status": "active",
       "priority": "low",
       "linkedTaskIds": [],
       "createdAt": "2026-11-29T08:07:36.588Z",
-      "updatedAt": "2026-11-29T08:07:36.592Z",
+      "updatedAt": "2026-11-29T15:07:47.524Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Track a skill/playbook to write: Add pipeline result caching for repeated news/briefing scans",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "skill",
-          "title": "Add pipeline result caching for repeated news/briefing scans",
-          "why": "Pipeline runs 24x/day across 10 tasks (~2.4 per task), avg 64-86s each. Many scans query overlapping sources (AI news, Africa tech). Caching recent source fetches (5-10 min TTL) would cut redundant network/LLM calls.",
-          "implementation": [
-            "Create 'pipeline-cache' skill with TTL-based key-value store (in-memory + disk)",
-            "Wrap pipeline source-fetch steps with cache check: if cached < 10 min, return cached",
-            "Instrument cache hit/miss metrics for tuning"
-          ],
-          "effort": "M",
-          "payload": {
-            "files": [
-              "skills/pipeline-cache.yaml",
-              "server/pipeline-runner.ts"
-            ]
-          },
-          "reviewDate": "2026-11-29"
-        },
-        "requestedAt": "2026-11-29T08:07:36.592Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "81c81ad8-25c2-4b20-8406-78a4de19e4aa",
@@ -10514,6 +10386,20 @@
       "createdAt": "2026-11-29T12:01:38.725Z",
       "updatedAt": "2026-11-29T12:01:38.770Z",
       "createdBy": "naxie",
+      "progressPct": 0
+    },
+    {
+      "id": "72402a4d-50cc-4daa-a14e-28bc8d0fdc11",
+      "role": "scheduler",
+      "title": "Africa AI news — BREAKING",
+      "detail": "Africa AI news — BREAKING",
+      "status": "active",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "58c4f127-42d5-430a-829f-5558507b9a13",
+      "createdAt": "2026-11-29T15:11:49.196Z",
+      "updatedAt": "2026-11-29T15:11:49.273Z",
+      "createdBy": "daemon",
       "progressPct": 0
     }
   ]
