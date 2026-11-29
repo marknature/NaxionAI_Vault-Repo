@@ -4008,3 +4008,8 @@
 {"jobId":"adhoc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"balanced","inputTokens":295,"outputTokens":136,"costUsd":0,"ts":"2026-11-29T09:12:05.294Z"}
 {"jobId":"persona-schedule-8453d3a4","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":145,"outputTokens":2,"costUsd":0,"ts":"2026-11-29T10:00:22.466Z"}
 {"jobId":"persona-schedule-8453d3a4","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":7667,"outputTokens":537,"costUsd":0,"ts":"2026-11-29T10:01:19.944Z"}
+{"jobId":"persona-schedule-8453d3a4","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":1207,"outputTokens":1236,"costUsd":0,"ts":"2026-11-29T10:02:05.304Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":479,"outputTokens":1133,"costUsd":0,"ts":"2026-11-29T10:02:27.124Z"}
+{"jobId":"persona-schedule-8453d3a4","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":9259,"outputTokens":590,"costUsd":0,"ts":"2026-11-29T10:02:47.889Z"}
+{"jobId":"persona-schedule-8453d3a4","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"planning","inputTokens":9993,"outputTokens":2471,"costUsd":0,"ts":"2026-11-29T10:02:52.488Z"}
+{"jobId":"persona-schedule-8453d3a4","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":1189,"outputTokens":1436,"costUsd":0,"ts":"2026-11-29T10:03:20.247Z"}
