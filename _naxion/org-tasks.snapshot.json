@@ -10393,12 +10393,26 @@
       "role": "scheduler",
       "title": "Africa AI news — BREAKING",
       "detail": "Africa AI news — BREAKING",
-      "status": "active",
+      "status": "done",
       "priority": "normal",
       "linkedTaskIds": [],
       "jobId": "58c4f127-42d5-430a-829f-5558507b9a13",
       "createdAt": "2026-11-29T15:11:49.196Z",
-      "updatedAt": "2026-11-29T15:11:49.273Z",
+      "updatedAt": "2026-11-29T15:15:02.374Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "e5e98de7-faf4-4969-b4d5-5325ca9bfb2b",
+      "role": "scheduler",
+      "title": "Evening AI recap — daily",
+      "detail": "Evening AI recap — daily",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "70167541-b2d8-438e-88d9-2431bb68f33a",
+      "createdAt": "2026-11-29T16:00:13.498Z",
+      "updatedAt": "2026-11-29T16:00:34.844Z",
       "createdBy": "daemon",
       "progressPct": 0
     }
