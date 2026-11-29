@@ -10487,6 +10487,34 @@
       "updatedAt": "2026-11-29T11:59:45.270Z",
       "createdBy": "naxie",
       "progressPct": 0
+    },
+    {
+      "id": "5ebd9201-21a0-4503-a2f5-9d647cd4c923",
+      "role": "executor",
+      "title": "Flow: journal",
+      "detail": "Flow: journal",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "4bc642fd-61d4-47cc-ad1a-a08d4be9d945",
+      "createdAt": "2026-11-29T12:01:38.609Z",
+      "updatedAt": "2026-11-29T12:01:38.651Z",
+      "createdBy": "naxie",
+      "progressPct": 0
+    },
+    {
+      "id": "48899587-9562-4c1d-8afb-dce58886d09f",
+      "role": "executor",
+      "title": "Flow: journal",
+      "detail": "Flow: journal",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "fb0b310e-392f-47bb-9c97-91271bfad8af",
+      "createdAt": "2026-11-29T12:01:38.725Z",
+      "updatedAt": "2026-11-29T12:01:38.770Z",
+      "createdBy": "naxie",
+      "progressPct": 0
     }
   ]
 }
