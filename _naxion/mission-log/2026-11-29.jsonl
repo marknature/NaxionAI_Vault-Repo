@@ -17,3 +17,5 @@
 {"ts":"2026-11-29T06:00:57.673Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (38734ms)","stepId":"1"}
 {"ts":"2026-11-29T06:00:57.675Z","kind":"progress","text":"Starting plan: 4 steps — Reading Gmail for \"newer_than:7d\", Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
 {"ts":"2026-11-29T06:01:05.230Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (7549ms)","stepId":"3"}
+{"ts":"2026-11-29T07:00:08.680Z","kind":"progress","text":"Starting plan: 1 step — vault.search"}
+{"ts":"2026-11-29T07:00:08.760Z","kind":"progress","text":"Step \"vault.search\" succeeded (50ms)","stepId":"0"}
