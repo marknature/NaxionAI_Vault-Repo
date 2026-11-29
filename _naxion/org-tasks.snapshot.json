@@ -10066,11 +10066,11 @@
       "role": "admin",
       "title": "Innovation Scan: Model reliability — model-reliability:llama3.1:8b-instruct-q4_K_M",
       "detail": "\"llama3.1:8b-instruct-q4_K_M\" failed 33% of calls in the last 7d (9/27) — still failing as of 2026-11-27T16:14:40.297Z\n\nLocal Ollama lane: \"llama3.1:8b-instruct-q4_K_M\" is unavailable or broken on this machine (last error: fetch failed). Check `ollama list` / `ollama pull llama3.1:8b-instruct-q4_K_M` and the runner's model id. switch_model will NOT fix this — it only re-points remote provider tiers.\n\nEvidence: cost.jsonl 2026-11-21..now: model=\"llama3.1:8b-instruct-q4_K_M\" backend=ollama calls=27 failed=9 failureRate=0.33 lastFailureAt=2026-11-27T16:14:40.297Z lastError=fetch failed",
-      "status": "backlog",
+      "status": "done",
       "priority": "high",
       "linkedTaskIds": [],
       "createdAt": "2026-11-28T09:37:20.186Z",
-      "updatedAt": "2026-11-28T09:37:20.186Z",
+      "updatedAt": "2026-11-29T11:59:24.622Z",
       "createdBy": "daemon",
       "progressPct": 0
     },
@@ -10458,6 +10458,34 @@
       "createdAt": "2026-11-29T10:30:16.603Z",
       "updatedAt": "2026-11-29T10:32:27.312Z",
       "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "21d2706d-8496-45ff-9091-a62a7af9a6ae",
+      "role": "executor",
+      "title": "Flow: journal",
+      "detail": "Flow: journal",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "adb50673-4d73-44db-8b51-73aa93db2408",
+      "createdAt": "2026-11-29T11:59:45.060Z",
+      "updatedAt": "2026-11-29T11:59:45.108Z",
+      "createdBy": "naxie",
+      "progressPct": 0
+    },
+    {
+      "id": "cbebf4f3-a345-4812-8270-9a30f895d76a",
+      "role": "executor",
+      "title": "Flow: journal",
+      "detail": "Flow: journal",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "88bbb50d-c7bc-48f4-b314-eea2ceb5467f",
+      "createdAt": "2026-11-29T11:59:45.238Z",
+      "updatedAt": "2026-11-29T11:59:45.270Z",
+      "createdBy": "naxie",
       "progressPct": 0
     }
   ]
