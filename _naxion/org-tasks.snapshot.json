@@ -10171,6 +10171,34 @@
       "updatedAt": "2026-11-29T06:01:36.754Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "4bfff27a-a394-432c-83c0-aec74fb003af",
+      "role": "scheduler",
+      "title": "World AI news — BREAKING",
+      "detail": "World AI news — BREAKING",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "86be99d0-a620-42d7-9361-347e98655838",
+      "createdAt": "2026-11-29T07:00:08.688Z",
+      "updatedAt": "2026-11-29T07:01:35.016Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "aacbbebe-8a66-47ba-89d4-336c316f2d39",
+      "role": "scheduler",
+      "title": "Weekend AI digest",
+      "detail": "Weekend AI digest",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "d46cab2d-6f98-41ba-96af-469fdfa341ce",
+      "createdAt": "2026-11-29T07:00:08.698Z",
+      "updatedAt": "2026-11-29T07:01:16.170Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
