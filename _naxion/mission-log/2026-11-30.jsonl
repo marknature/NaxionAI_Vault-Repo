@@ -39,3 +39,9 @@
 {"ts":"2026-11-30T07:43:37.708Z","kind":"progress","text":"Step \"Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web\" succeeded (174441ms)","stepId":"0"}
 {"ts":"2026-11-30T07:43:37.724Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
 {"ts":"2026-11-30T07:43:37.762Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (8ms)","stepId":"2"}
+{"ts":"2026-11-30T07:45:37.592Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (120015ms)","stepId":"1"}
+{"ts":"2026-11-30T07:45:37.596Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Fetch and summarize AI news from Americas sources only\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-11-30T07:45:37.763Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (120003ms)","stepId":"1"}
+{"ts":"2026-11-30T07:45:37.773Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-11-30T07:47:07.663Z","kind":"blocker","text":"Step \"Asking a peer to review the draft\" failed: peer.review wall-time cap (90s) exceeded — kept the existing draft","stepId":"3"}
+{"ts":"2026-11-30T07:47:07.929Z","kind":"blocker","text":"Step \"Asking a peer to review the draft\" failed: peer.review wall-time cap (90s) exceeded — kept the existing draft","stepId":"3"}

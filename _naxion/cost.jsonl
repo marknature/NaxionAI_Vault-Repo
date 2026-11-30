@@ -4070,3 +4070,7 @@
 {"jobId":"persona-schedule-d931f64d","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":1364,"outputTokens":96,"costUsd":0,"ts":"2026-11-30T07:36:13.429Z"}
 {"jobId":"fb240f14-769c-4c82-9651-1874b9b7a607","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":136,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T07:40:40.769Z"}
 {"jobId":"e9158bcd-0fdf-4571-9c35-2d73fdd3ce68","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":146,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T07:40:43.014Z"}
+{"jobId":"fb240f14-769c-4c82-9651-1874b9b7a607","model":"qwen2.5:3b","backend":"ollama","profile":"planning","inputTokens":9973,"outputTokens":1083,"costUsd":0,"ts":"2026-11-30T07:47:11.393Z"}
+{"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":382,"outputTokens":174,"costUsd":0,"ts":"2026-11-30T07:48:03.078Z"}
+{"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":362,"outputTokens":131,"costUsd":0,"ts":"2026-11-30T07:48:32.655Z"}
+{"jobId":"fb240f14-769c-4c82-9651-1874b9b7a607","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":9029,"outputTokens":484,"costUsd":0,"ts":"2026-11-30T07:59:24.889Z"}
