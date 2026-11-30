@@ -4061,3 +4061,12 @@
 {"jobId":"persona-schedule-0ab1730c","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":144,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T07:00:33.259Z"}
 {"jobId":"persona-schedule-8bcd1996","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":8143,"outputTokens":248,"costUsd":0,"ts":"2026-11-30T07:06:31.933Z"}
 {"jobId":"persona-schedule-d931f64d","model":"qwen2.5:3b","backend":"ollama","profile":"planning","inputTokens":9982,"outputTokens":851,"costUsd":0,"ts":"2026-11-30T07:10:07.073Z"}
+{"jobId":"persona-schedule-0ab1730c","model":"gemma3:1b","backend":"ollama","profile":"planning","inputTokens":9979,"outputTokens":1130,"costUsd":0,"ts":"2026-11-30T07:12:09.461Z"}
+{"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":400,"outputTokens":125,"costUsd":0,"ts":"2026-11-30T07:12:36.858Z"}
+{"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":329,"outputTokens":172,"costUsd":0,"ts":"2026-11-30T07:12:56.823Z"}
+{"jobId":"persona-schedule-d931f64d","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":0,"outputTokens":0,"costUsd":0,"ts":"2026-11-30T07:18:03.951Z","ok":false,"error":"fetch failed"}
+{"jobId":"persona-schedule-0ab1730c","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":8593,"outputTokens":474,"costUsd":0,"ts":"2026-11-30T07:25:06.921Z"}
+{"jobId":"persona-schedule-d931f64d","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":8145,"outputTokens":606,"costUsd":0,"ts":"2026-11-30T07:35:26.238Z"}
+{"jobId":"persona-schedule-d931f64d","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":1364,"outputTokens":96,"costUsd":0,"ts":"2026-11-30T07:36:13.429Z"}
+{"jobId":"fb240f14-769c-4c82-9651-1874b9b7a607","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":136,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T07:40:40.769Z"}
+{"jobId":"e9158bcd-0fdf-4571-9c35-2d73fdd3ce68","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":146,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T07:40:43.014Z"}
