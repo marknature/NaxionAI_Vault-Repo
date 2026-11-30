@@ -10415,6 +10415,20 @@
       "updatedAt": "2026-11-29T16:00:34.844Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "7cb088ba-aecb-4ebc-8de6-61f3630f744a",
+      "role": "scheduler",
+      "title": "Daily briefing",
+      "detail": "Daily briefing",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "be7085c9-12a6-46e8-99df-20b467ee60d6",
+      "createdAt": "2026-11-30T05:00:26.336Z",
+      "updatedAt": "2026-11-30T05:06:00.470Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
