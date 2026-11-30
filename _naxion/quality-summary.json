@@ -1,12 +1,12 @@
 {
-  "totalFlags": 81,
+  "totalFlags": 82,
   "upvotes": 51,
-  "downvotes": 30,
-  "rate": 0.6296296296296297,
+  "downvotes": 31,
+  "rate": 0.6219512195121951,
   "topCategories": [
     {
       "category": "accuracy",
-      "count": 54
+      "count": 55
     },
     {
       "category": "other",
@@ -14,6 +14,23 @@
     }
   ],
   "recentFlags": [
+    {
+      "jobId": "676768de-0c4e-4567-8d71-b038dd741ed1",
+      "rating": "down",
+      "score": 0.57,
+      "category": "accuracy",
+      "template": "general-task",
+      "taskKind": "insights:general-task",
+      "axes": {
+        "factuality_risk": 0.6,
+        "citation_coverage": 0.6,
+        "persona_fit": 0.7,
+        "prompt_alignment": 0.7
+      },
+      "note": "auto · quality.check",
+      "source": "auto",
+      "ts": "2026-11-30T09:00:28.664Z"
+    },
     {
       "jobId": "e9158bcd-0fdf-4571-9c35-2d73fdd3ce68",
       "rating": "down",
@@ -336,23 +353,6 @@
       "note": "auto · quality.check",
       "source": "auto",
       "ts": "2026-11-10T15:03:09.306Z"
-    },
-    {
-      "jobId": "a2f96bee-dfe5-4a1d-b512-4eb6e18b4ab2",
-      "rating": "up",
-      "score": 0.7,
-      "category": "accuracy",
-      "persona": "Naxie",
-      "taskKind": "naxie:converse",
-      "axes": {
-        "factuality_risk": 0.3,
-        "citation_coverage": 1,
-        "persona_fit": 0.7,
-        "prompt_alignment": 0.7
-      },
-      "note": "auto · quality.check",
-      "source": "auto",
-      "ts": "2026-11-10T14:06:00.478Z"
     }
   ]
 }
