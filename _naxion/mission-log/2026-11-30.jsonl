@@ -25,3 +25,9 @@
 {"ts":"2026-11-30T07:03:01.046Z","kind":"progress","text":"Step \"Researching \"Weekly trend brief across brands and industry; name disagreements between perspe…\" — vault + web\" succeeded (129683ms)","stepId":"0"}
 {"ts":"2026-11-30T07:03:01.051Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Weekly trend brief across brands and industry; name disagreements between perspe…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
 {"ts":"2026-11-30T07:03:01.086Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (6ms)","stepId":"2"}
+{"ts":"2026-11-30T07:04:59.142Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (120011ms)","stepId":"1"}
+{"ts":"2026-11-30T07:04:59.145Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Plan content calendar slots for personal + Variety & Co accounts for the week; k…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-11-30T07:05:01.087Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (120005ms)","stepId":"1"}
+{"ts":"2026-11-30T07:05:01.092Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Weekly trend brief across brands and industry; name disagreements between perspe…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-11-30T07:06:29.202Z","kind":"blocker","text":"Step \"Asking a peer to review the draft\" failed: peer.review wall-time cap (90s) exceeded — kept the existing draft","stepId":"3"}
+{"ts":"2026-11-30T07:06:31.116Z","kind":"blocker","text":"Step \"Asking a peer to review the draft\" failed: peer.review wall-time cap (90s) exceeded — kept the existing draft","stepId":"3"}

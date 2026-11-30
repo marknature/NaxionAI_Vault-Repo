@@ -4059,3 +4059,5 @@
 {"jobId":"persona-schedule-d931f64d","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":148,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T07:00:28.672Z"}
 {"jobId":"persona-schedule-7f57e065","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":149,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T07:00:31.094Z"}
 {"jobId":"persona-schedule-0ab1730c","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":144,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T07:00:33.259Z"}
+{"jobId":"persona-schedule-8bcd1996","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":8143,"outputTokens":248,"costUsd":0,"ts":"2026-11-30T07:06:31.933Z"}
+{"jobId":"persona-schedule-d931f64d","model":"qwen2.5:3b","backend":"ollama","profile":"planning","inputTokens":9982,"outputTokens":851,"costUsd":0,"ts":"2026-11-30T07:10:07.073Z"}

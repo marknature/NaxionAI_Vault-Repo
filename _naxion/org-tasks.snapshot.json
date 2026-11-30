@@ -10429,6 +10429,76 @@
       "updatedAt": "2026-11-30T05:06:00.470Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "448dce57-039a-465c-86e4-9216bd92405d",
+      "role": "executor",
+      "title": "MD Weekly Board — 2026-11-30",
+      "detail": "MD Weekly Board — 2026-11-30",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "47438de2-f562-4868-a94d-86dcaa16ff4f",
+      "createdAt": "2026-11-30T06:10:55.727Z",
+      "updatedAt": "2026-11-30T06:19:22.518Z",
+      "createdBy": "naxie",
+      "progressPct": 0
+    },
+    {
+      "id": "40c46e85-86aa-4375-a54a-b426355c0611",
+      "role": "scheduler",
+      "title": "Africa AI news — BREAKING",
+      "detail": "Africa AI news — BREAKING",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "97468dbc-23ed-4965-b49e-fd80d92b7a86",
+      "createdAt": "2026-11-30T06:11:10.641Z",
+      "updatedAt": "2026-11-30T06:19:14.343Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "d76e82a7-d472-427d-8e47-3d620fe493dc",
+      "role": "scheduler",
+      "title": "Daily briefing",
+      "detail": "Daily briefing",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "65c94efc-0c4f-48f6-9201-64ffd13f8227",
+      "createdAt": "2026-11-30T06:19:14.347Z",
+      "updatedAt": "2026-11-30T06:21:12.003Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "2c7020b0-a382-4105-bae8-cd07c2e9e579",
+      "role": "scheduler",
+      "title": "Events & Competition Scan — daily",
+      "detail": "Events & Competition Scan — daily",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "1a118657-0831-446d-a022-149e364b527c",
+      "createdAt": "2026-11-30T06:19:22.524Z",
+      "updatedAt": "2026-11-30T06:20:17.058Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "561f1f79-d55d-4ef6-a6e9-a1bb8c8bec98",
+      "role": "scheduler",
+      "title": "World AI news — BREAKING",
+      "detail": "World AI news — BREAKING",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "ee4b8824-b9ad-438e-800f-8c1497374dda",
+      "createdAt": "2026-11-30T07:00:11.312Z",
+      "updatedAt": "2026-11-30T07:01:14.414Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
