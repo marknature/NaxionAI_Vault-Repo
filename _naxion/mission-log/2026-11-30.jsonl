@@ -1,0 +1,13 @@
+{"ts":"2026-11-30T05:00:26.285Z","kind":"progress","text":"Starting plan: 4 steps — inbox.read_unread, email.list_triage, org.approvals_pending, calendar.read_today"}
+{"ts":"2026-11-30T05:00:26.394Z","kind":"progress","text":"Starting plan: 0 steps —"}
+{"ts":"2026-11-30T05:00:26.426Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (4ms)","stepId":"0"}
+{"ts":"2026-11-30T05:00:26.428Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (0ms)","stepId":"1"}
+{"ts":"2026-11-30T05:00:26.430Z","kind":"progress","text":"Step \"org.approvals_pending\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-11-30T05:00:26.432Z","kind":"progress","text":"Step \"calendar.read_today\" succeeded (1ms)","stepId":"3"}
+{"ts":"2026-11-30T05:00:52.409Z","kind":"progress","text":"Starting plan: 1 step — Searching your second brain for \"weekly goals OR this week goals OR week goals\""}
+{"ts":"2026-11-30T05:00:52.462Z","kind":"progress","text":"Step \"Searching your second brain for \"weekly goals OR this week goals OR week goals\"\" succeeded (45ms)","stepId":"0"}
+{"ts":"2026-11-30T05:01:01.942Z","kind":"progress","text":"Starting plan: 3 steps — Searching your second brain for \"weekly goals OR this week goals OR week goals\", Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-11-30T05:01:01.951Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (3ms)","stepId":"2"}
+{"ts":"2026-11-30T05:01:22.186Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (20238ms)","stepId":"1"}
+{"ts":"2026-11-30T05:01:22.187Z","kind":"progress","text":"Starting plan: 4 steps — Searching your second brain for \"weekly goals OR this week goals OR week goals\", Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-11-30T05:01:30.534Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (8340ms)","stepId":"3"}
