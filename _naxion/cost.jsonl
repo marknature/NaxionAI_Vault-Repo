@@ -4074,3 +4074,5 @@
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":382,"outputTokens":174,"costUsd":0,"ts":"2026-11-30T07:48:03.078Z"}
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":362,"outputTokens":131,"costUsd":0,"ts":"2026-11-30T07:48:32.655Z"}
 {"jobId":"fb240f14-769c-4c82-9651-1874b9b7a607","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":9029,"outputTokens":484,"costUsd":0,"ts":"2026-11-30T07:59:24.889Z"}
+{"jobId":"e9158bcd-0fdf-4571-9c35-2d73fdd3ce68","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":9354,"outputTokens":489,"costUsd":0,"ts":"2026-11-30T08:11:07.410Z"}
+{"jobId":"persona-schedule-a72cb8c0","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":139,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T08:11:16.432Z"}
