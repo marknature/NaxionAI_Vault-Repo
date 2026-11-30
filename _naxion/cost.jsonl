@@ -4094,3 +4094,10 @@
 {"jobId":"persona-schedule-53c287c9","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":145,"outputTokens":2,"costUsd":0,"ts":"2026-11-30T10:00:21.958Z"}
 {"jobId":"persona-schedule-53c287c9","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"planning","inputTokens":9985,"outputTokens":1739,"costUsd":0,"ts":"2026-11-30T10:01:01.747Z"}
 {"jobId":"persona-schedule-53c287c9","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":7708,"outputTokens":741,"costUsd":0,"ts":"2026-11-30T10:01:22.654Z"}
+{"jobId":"persona-schedule-53c287c9","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":1357,"outputTokens":2027,"costUsd":0,"ts":"2026-11-30T10:02:09.152Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":554,"outputTokens":1253,"costUsd":0,"ts":"2026-11-30T10:02:45.035Z"}
+{"jobId":"persona-schedule-53c287c9","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":9471,"outputTokens":657,"costUsd":0,"ts":"2026-11-30T10:03:01.816Z"}
+{"jobId":"persona-schedule-53c287c9","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":1336,"outputTokens":1648,"costUsd":0,"ts":"2026-11-30T10:03:36.039Z"}
+{"jobId":"persona-schedule-53c287c9","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":10432,"outputTokens":696,"costUsd":0,"ts":"2026-11-30T10:04:00.897Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":657,"outputTokens":346,"costUsd":0,"ts":"2026-11-30T10:04:12.269Z"}
+{"jobId":"persona-schedule-53c287c9","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":1336,"outputTokens":1508,"costUsd":0,"ts":"2026-11-30T10:04:52.353Z"}
