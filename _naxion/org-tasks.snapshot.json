@@ -10596,6 +10596,48 @@
       "updatedAt": "2026-11-30T16:16:36.782Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "6e48427f-978a-467b-8079-6f8498757afa",
+      "role": "scheduler",
+      "title": "Daily briefing",
+      "detail": "Daily briefing",
+      "status": "active",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "552dece1-6b08-498c-9e2c-28946ad3121c",
+      "createdAt": "2026-12-01T05:59:22.147Z",
+      "updatedAt": "2026-12-01T05:59:22.162Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "22bcdd5e-5b84-4b93-9591-ee894953273a",
+      "role": "scheduler",
+      "title": "Events & Competition Scan — daily",
+      "detail": "Events & Competition Scan — daily",
+      "status": "active",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "6c5cf994-d311-4b1d-9ee6-89ece4e6c7d7",
+      "createdAt": "2026-12-01T05:59:22.300Z",
+      "updatedAt": "2026-12-01T05:59:22.308Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "d638088b-0663-4d3c-9286-d065ef184b95",
+      "role": "scheduler",
+      "title": "Africa AI news — BREAKING",
+      "detail": "Africa AI news — BREAKING",
+      "status": "active",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "39654aab-370e-4705-95db-6df3120c320a",
+      "createdAt": "2026-12-01T06:03:01.607Z",
+      "updatedAt": "2026-12-01T06:03:01.640Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
