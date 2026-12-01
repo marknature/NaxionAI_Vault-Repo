@@ -2,7 +2,7 @@
 type: template
 title: Plain-text brief (custom-scribe-plain-text-brief)
 slug: custom-scribe-plain-text-brief
-created: 2026-12-01T06:08:43.347Z
+created: 2026-12-01T06:08:56.192Z
 templateId: custom-scribe-plain-text-brief
 role: Custom
 originTask: Write a lean plain-text brief on the topic provided: short paragraphs, no Markdown markers, no headings with #, no bullet symbols except simple dashes. Call document.create with format 'txt', then return the file path.
