@@ -5,3 +5,6 @@
 {"ts":"2026-12-01T07:01:14.059Z","kind":"progress","text":"Step \"Researching \"search intent\" — vault + web\" succeeded (40968ms)","stepId":"0"}
 {"ts":"2026-12-01T07:01:14.068Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"search intent\" — vault + web, Quality-checking the draft, Security-scanning the note"}
 {"ts":"2026-12-01T07:01:14.079Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (3ms)","stepId":"2"}
+{"ts":"2026-12-01T07:01:37.404Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (23327ms)","stepId":"1"}
+{"ts":"2026-12-01T07:01:37.407Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"search intent\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-01T07:01:48.017Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (10598ms)","stepId":"3"}
