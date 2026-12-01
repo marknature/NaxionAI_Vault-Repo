@@ -25,3 +25,8 @@
 {"ts":"2026-12-01T11:00:18.427Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
 {"ts":"2026-12-01T11:00:18.489Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (1ms)","stepId":"0"}
 {"ts":"2026-12-01T11:00:18.492Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (2ms)","stepId":"1"}
+{"ts":"2026-12-01T15:00:05.185Z","kind":"progress","text":"Starting plan: 1 step — org.approvals_pending"}
+{"ts":"2026-12-01T15:00:05.198Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
+{"ts":"2026-12-01T15:00:05.312Z","kind":"progress","text":"Step \"org.approvals_pending\" succeeded (28ms)","stepId":"0"}
+{"ts":"2026-12-01T15:00:05.590Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (0ms)","stepId":"0"}
+{"ts":"2026-12-01T15:00:05.598Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (7ms)","stepId":"1"}
