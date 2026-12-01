@@ -30749,3 +30749,6 @@
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"World AI news — BREAKING","detail":"","jobId":"c298b9a1-6e48-4e31-998e-26bf8f8c93ab","result":"success","id":"mx4cnh6a-17","ts":"2026-12-01T07:02:22.642Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx4cvoit-18","ts":"2026-12-01T07:08:45.413Z"}
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mx4cvqxy-19","ts":"2026-12-01T07:08:48.550Z"}
+{"level":"info","actor":"naxie","action":"notify.attention","target":"persona-scheduler-missed-runs","detail":"2 scheduled run(s) were skipped while the server was unavailable. Catch-up is disabled.","result":"success","id":"mx4eriq6-20","ts":"2026-12-01T08:01:30.510Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx4f0uap-21","ts":"2026-12-01T08:08:45.409Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mx4f0xf8-22","ts":"2026-12-01T08:08:49.460Z"}
