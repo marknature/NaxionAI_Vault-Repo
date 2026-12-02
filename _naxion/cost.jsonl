@@ -4158,3 +4158,5 @@
 {"jobId":"09ed9fbd-b2f2-4b9f-b38d-bcd06861c7a5","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":0,"outputTokens":0,"costUsd":0,"ts":"2026-12-02T06:03:27.849Z","ok":false,"error":"fetch failed"}
 {"jobId":"a2393733-d3b1-4df2-bd6f-f7a7c199b125","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"none","inputTokens":1526,"outputTokens":4096,"costUsd":0,"ts":"2026-12-02T06:04:37.069Z"}
 {"jobId":"a2393733-d3b1-4df2-bd6f-f7a7c199b125","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"none","inputTokens":2255,"outputTokens":4096,"costUsd":0,"ts":"2026-12-02T06:05:18.875Z"}
+{"jobId":"fcc63201-6fab-427f-8eef-5f08335c84c0","model":"qwen2.5:3b","backend":"ollama","profile":"none","inputTokens":2760,"outputTokens":1287,"costUsd":0,"ts":"2026-12-02T06:10:42.711Z"}
+{"jobId":"persona-schedule-e8eab2db","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":150,"outputTokens":2,"costUsd":0,"ts":"2026-12-02T06:10:47.662Z"}

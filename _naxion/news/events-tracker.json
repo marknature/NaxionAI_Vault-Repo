@@ -5,16 +5,6 @@
   "url": "https://firebasehybridaihackathon.devpost.com/?ref_content=online-hackathons&ref_feature=challenge&ref_medium=artificial-intelligence-channel"
  },
  {
-  "name": "Global Devpost Hackathon - Africa Innovation Challenge",
-  "deadline": "2026-11-21",
-  "url": "https://devpost.com/africa-innovation-challenge"
- },
- {
-  "name": "Global AI Hackathon",
-  "deadline": "2026-11-23",
-  "url": "https://www.devpost.com/hackathons/global-ai-hackathon"
- },
- {
   "name": "HackWithAditya",
   "deadline": "2026-11-25",
   "url": "https://hackwithaditya.devpost.com/"
@@ -38,5 +28,10 @@
   "name": "TOP PICK: Starfield Labs (lablab.ai) — gateway to live AI hackathons with sponsor prizes; new challenges drop weekly",
   "deadline": "2026-11-28",
   "url": "https://lablab.ai"
+ },
+ {
+  "name": "TOP PICK: GDG Harare presents DevFest Harare: Building in the Agentic Era — a unique opportunity to learn and network w",
+  "deadline": "2026-12-02",
+  "url": "https://gdg.community.dev/events/details/google-gdg-harare-presents-devfest-harare-building-in-the-agentic-era/"
  }
 ]
