@@ -30895,3 +30895,5 @@
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx6mb3n3-164","ts":"2026-12-02T21:08:13.743Z"}
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:1 alert:1","detail":"core fails: 6ad666e8-175a-4852-8d3e-e17e149b6780:token not accepted by api.buffer.com — check the Buffer Public API access token | alerts: supabase","result":"failure","id":"mx6mbd06-165","ts":"2026-12-02T21:08:25.878Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx6og9es-166","ts":"2026-12-02T22:08:13.732Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mx6ogrbq-167","ts":"2026-12-02T22:08:36.950Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx6qlf6v-168","ts":"2026-12-02T23:08:13.735Z"}
