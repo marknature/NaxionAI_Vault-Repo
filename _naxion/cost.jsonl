@@ -4185,3 +4185,10 @@
 {"jobId":"adhoc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"balanced","inputTokens":295,"outputTokens":171,"costUsd":0,"ts":"2026-12-02T09:21:48.879Z"}
 {"jobId":"persona-schedule-f3d503fc","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":145,"outputTokens":2,"costUsd":0,"ts":"2026-12-02T10:00:26.715Z"}
 {"jobId":"persona-schedule-f3d503fc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":8009,"outputTokens":1080,"costUsd":0,"ts":"2026-12-02T10:01:53.616Z"}
+{"jobId":"persona-schedule-f3d503fc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":1464,"outputTokens":1418,"costUsd":0,"ts":"2026-12-02T10:02:40.872Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":654,"outputTokens":1022,"costUsd":0,"ts":"2026-12-02T10:03:06.766Z"}
+{"jobId":"persona-schedule-f3d503fc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"planning","inputTokens":9985,"outputTokens":2729,"costUsd":0,"ts":"2026-12-02T10:03:18.695Z"}
+{"jobId":"persona-schedule-f3d503fc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"synthesis","inputTokens":9719,"outputTokens":1128,"costUsd":0,"ts":"2026-12-02T10:03:34.525Z"}
+{"jobId":"persona-schedule-f3d503fc","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"extraction","inputTokens":1674,"outputTokens":2085,"costUsd":0,"ts":"2026-12-02T10:04:26.692Z"}
+{"jobId":"074cc930-5a54-4d16-bf30-6219c8652dca","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"none","inputTokens":1395,"outputTokens":1465,"costUsd":0,"ts":"2026-12-02T10:31:28.966Z"}
+{"jobId":"074cc930-5a54-4d16-bf30-6219c8652dca","model":"nvidia/nemotron-3-ultra-550b-a55b:free","backend":"openrouter","profile":"none","inputTokens":1478,"outputTokens":2819,"costUsd":0,"ts":"2026-12-02T10:32:48.825Z"}
