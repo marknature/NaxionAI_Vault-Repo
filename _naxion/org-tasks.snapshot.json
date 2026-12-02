@@ -10750,6 +10750,34 @@
       "updatedAt": "2026-12-02T07:03:19.457Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "858ea5ca-dc90-4219-909a-8115ec48dfb4",
+      "role": "scheduler",
+      "title": "Event deadline reminders",
+      "detail": "Event deadline reminders",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "5bcb66df-5eae-4471-95a0-58554becaed9",
+      "createdAt": "2026-12-02T10:00:16.672Z",
+      "updatedAt": "2026-12-02T10:00:18.882Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "1de359dc-3714-49f5-9fa2-d7d2b335b396",
+      "role": "scheduler",
+      "title": "Africa Tech Alerts — BREAKING (threats & breakthroughs)",
+      "detail": "Africa Tech Alerts — BREAKING (threats & breakthroughs)",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "074cc930-5a54-4d16-bf30-6219c8652dca",
+      "createdAt": "2026-12-02T10:30:25.558Z",
+      "updatedAt": "2026-12-02T10:32:49.775Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
