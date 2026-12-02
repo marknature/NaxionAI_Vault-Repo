@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:09:07.680Z",
+  "updatedAt": "2026-12-02T19:08:34.199Z",
   "entries": {
     "reflection:daily": {
       "template": "reflection:daily",
@@ -13,23 +13,23 @@
     },
     "innovation-scan": {
       "template": "innovation-scan",
-      "totalRuns": 226,
+      "totalRuns": 227,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 95.4,
+      "avgDurationSec": 98.1,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "todo-brief": {
       "template": "todo-brief",
-      "totalRuns": 79,
+      "totalRuns": 80,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 4.1,
+      "avgDurationSec": 2.6,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "weekly-rollup": {
       "template": "weekly-rollup",
@@ -43,43 +43,43 @@
     },
     "system-audit": {
       "template": "system-audit",
-      "totalRuns": 94,
+      "totalRuns": 95,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 27.2,
+      "avgDurationSec": 75.9,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "africa-ai-news": {
       "template": "africa-ai-news",
-      "totalRuns": 115,
+      "totalRuns": 116,
       "totalFailed": 5,
       "failureRate": 0.04,
-      "avgDurationSec": 483.7,
+      "avgDurationSec": 307.4,
       "topError": "terminated",
       "remedy": "prior runs of this type failed ~4% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-01"
     },
     "world-ai-news": {
       "template": "world-ai-news",
-      "totalRuns": 75,
+      "totalRuns": 76,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 115.1,
+      "avgDurationSec": 185.7,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "daily-briefing": {
       "template": "daily-briefing",
-      "totalRuns": 86,
+      "totalRuns": 87,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 467.6,
+      "avgDurationSec": 378.4,
       "topError": "tool:peer.review step failed 1/1 runs",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-01"
     },
     "weekly-improvement": {
       "template": "weekly-improvement",
@@ -93,43 +93,44 @@
     },
     "general-task": {
       "template": "general-task",
-      "totalRuns": 54,
+      "totalRuns": 57,
       "totalFailed": 4,
       "failureRate": 0.07,
       "avgDurationSec": 0,
       "topError": "tool:peer.review step failed 3/3 runs",
       "remedy": "prior runs of this type failed ~7% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "events-competition-scan": {
       "template": "events-competition-scan",
-      "totalRuns": 66,
+      "totalRuns": 68,
       "totalFailed": 3,
-      "failureRate": 0.05,
-      "avgDurationSec": 546,
+      "failureRate": 0.04,
+      "avgDurationSec": 813.4,
       "topError": "This operation was aborted",
-      "remedy": "prior runs of this type TIMED OUT — split the work into parallel independent sub-agents rather than one long serial chain, prefer cached/cheaper paths (e.g. db schema cache), and avoid unnecessarily heavy steps.",
-      "lastSeen": "2026-11-29"
+      "remedy": "prior runs of this type are SLOW (avg ~813s vs a 600s budget) — split the work into parallel independent sub-agents and avoid unnecessarily heavy steps.",
+      "lastSeen": "2026-12-01",
+      "slow": true
     },
     "deadline-reminders": {
       "template": "deadline-reminders",
-      "totalRuns": 55,
+      "totalRuns": 56,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 0,
+      "avgDurationSec": 2.2,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "evening-recap": {
       "template": "evening-recap",
-      "totalRuns": 55,
+      "totalRuns": 56,
       "totalFailed": 2,
       "failureRate": 0.04,
-      "avgDurationSec": 344,
+      "avgDurationSec": 40.8,
       "topError": "This operation was aborted",
       "remedy": "prior runs of this type TIMED OUT — split the work into parallel independent sub-agents rather than one long serial chain, prefer cached/cheaper paths (e.g. db schema cache), and avoid unnecessarily heavy steps.",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "weekend-digest": {
       "template": "weekend-digest",
@@ -143,13 +144,13 @@
     },
     "africa-tech-alerts": {
       "template": "africa-tech-alerts",
-      "totalRuns": 61,
+      "totalRuns": 62,
       "totalFailed": 1,
       "failureRate": 0.02,
-      "avgDurationSec": 121.6,
+      "avgDurationSec": 144.2,
       "topError": "OpenRouter N: {\"error\":{\"message\":\"Provider returned error\",\"code\":N,\"metada",
       "remedy": "prior runs of this type failed ~2% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "board:md-weekly": {
       "template": "board:md-weekly",
@@ -160,66 +161,6 @@
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
       "lastSeen": "2026-11-29"
-    },
-    "flow:c1fb33c9": {
-      "template": "flow:c1fb33c9",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0.1,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-02"
-    },
-    "flow:07578a16": {
-      "template": "flow:07578a16",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0.1,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-02"
-    },
-    "flow:b40eba17": {
-      "template": "flow:b40eba17",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-02"
-    },
-    "flow:9ab4b6f2": {
-      "template": "flow:9ab4b6f2",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-02"
-    },
-    "flow:8cf74c81": {
-      "template": "flow:8cf74c81",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-02"
-    },
-    "flow:cf0d5ef2": {
-      "template": "flow:cf0d5ef2",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-02"
     },
     "flow:ae481493": {
       "template": "flow:ae481493",
