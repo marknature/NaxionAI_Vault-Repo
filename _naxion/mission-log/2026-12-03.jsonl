@@ -15,3 +15,6 @@
 {"ts":"2026-12-03T07:00:07.610Z","kind":"progress","text":"Starting plan: 1 step — vault.search"}
 {"ts":"2026-12-03T07:00:07.692Z","kind":"progress","text":"Step \"vault.search\" succeeded (42ms)","stepId":"0"}
 {"ts":"2026-12-03T10:00:46.344Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web"}
+{"ts":"2026-12-03T10:01:43.846Z","kind":"progress","text":"Step \"Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web\" succeeded (57469ms)","stepId":"0"}
+{"ts":"2026-12-03T10:01:43.856Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-03T10:01:43.868Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (2ms)","stepId":"2"}
