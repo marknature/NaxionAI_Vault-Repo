@@ -10792,6 +10792,34 @@
       "updatedAt": "2026-12-02T16:01:10.521Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "7e8590c2-1dcc-444a-9ca4-be42aeb88464",
+      "role": "scheduler",
+      "title": "Africa AI news — BREAKING",
+      "detail": "Africa AI news — BREAKING",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "e972c6a7-9494-462f-8ded-63560599c0f0",
+      "createdAt": "2026-12-03T06:00:06.523Z",
+      "updatedAt": "2026-12-03T06:02:27.012Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "88bc62e6-7cf4-49b1-923a-e7b8ef971cc4",
+      "role": "scheduler",
+      "title": "World AI news — BREAKING",
+      "detail": "World AI news — BREAKING",
+      "status": "active",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "b19890f2-a4fb-44b5-aed5-f77dbe99a229",
+      "createdAt": "2026-12-03T07:00:07.368Z",
+      "updatedAt": "2026-12-03T07:00:07.370Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
