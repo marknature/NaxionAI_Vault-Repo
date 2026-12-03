@@ -5520,3 +5520,4 @@
 {"id":"openrouter","ok":true,"detail":"OpenRouter ok — ","latencyMs":828,"ts":"2026-12-03T17:32:09.324Z"}
 {"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":828,"ts":"2026-12-03T17:32:09.325Z"}
 {"id":"supabase","ok":true,"detail":"Supabase reachable (HTTP 200)","latencyMs":1592,"ts":"2026-12-03T17:32:10.090Z"}
+{"id":"supabase","ok":false,"detail":"fetch failed","latencyMs":3107,"ts":"2026-12-03T19:03:29.776Z"}
