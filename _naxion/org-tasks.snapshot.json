@@ -10812,12 +10812,12 @@
       "role": "scheduler",
       "title": "World AI news — BREAKING",
       "detail": "World AI news — BREAKING",
-      "status": "active",
+      "status": "done",
       "priority": "normal",
       "linkedTaskIds": [],
       "jobId": "b19890f2-a4fb-44b5-aed5-f77dbe99a229",
       "createdAt": "2026-12-03T07:00:07.368Z",
-      "updatedAt": "2026-12-03T07:00:07.370Z",
+      "updatedAt": "2026-12-03T07:02:11.328Z",
       "createdBy": "daemon",
       "progressPct": 0
     }
