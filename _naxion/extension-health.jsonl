@@ -5523,3 +5523,6 @@
 {"id":"supabase","ok":false,"detail":"fetch failed","latencyMs":3107,"ts":"2026-12-03T19:03:29.776Z"}
 {"id":"openrouter","ok":false,"detail":"fetch failed","latencyMs":15225,"ts":"2026-12-03T19:03:41.351Z"}
 {"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":15091,"ts":"2026-12-03T19:03:41.384Z"}
+{"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":1680,"ts":"2026-12-03T20:03:27.767Z"}
+{"id":"openrouter","ok":true,"detail":"OpenRouter ok — ","latencyMs":1724,"ts":"2026-12-03T20:03:27.808Z"}
+{"id":"supabase","ok":true,"detail":"Supabase reachable (HTTP 200)","latencyMs":2001,"ts":"2026-12-03T20:03:28.091Z"}
