@@ -14,3 +14,4 @@
 {"ts":"2026-12-03T06:03:44.844Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (61873ms)","stepId":"0"}
 {"ts":"2026-12-03T07:00:07.610Z","kind":"progress","text":"Starting plan: 1 step — vault.search"}
 {"ts":"2026-12-03T07:00:07.692Z","kind":"progress","text":"Step \"vault.search\" succeeded (42ms)","stepId":"0"}
+{"ts":"2026-12-03T10:00:46.344Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web"}
