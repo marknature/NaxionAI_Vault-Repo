@@ -30904,3 +30904,5 @@
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx6uvqg1-173","ts":"2026-12-03T01:08:13.345Z"}
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mx6uvunj-174","ts":"2026-12-03T01:08:18.799Z"}
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mx6x10k9-176","ts":"2026-12-03T02:08:18.969Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mx6z61tl-177","ts":"2026-12-03T03:08:13.113Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:1 alert:1","detail":"core fails: 6ad666e8-175a-4852-8d3e-e17e149b6780:token not accepted by api.buffer.com — check the Buffer Public API access token | alerts: supabase","result":"failure","id":"mx6z6bf1-178","ts":"2026-12-03T03:08:25.549Z"}
