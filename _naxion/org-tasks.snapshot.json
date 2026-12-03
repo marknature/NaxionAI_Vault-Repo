@@ -10834,6 +10834,20 @@
       "updatedAt": "2026-12-03T10:00:10.166Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "2f3e026d-b265-4e7f-8b9e-d4b2c18d7d94",
+      "role": "scheduler",
+      "title": "Africa Tech Alerts — BREAKING (threats & breakthroughs)",
+      "detail": "Africa Tech Alerts — BREAKING (threats & breakthroughs)",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "c5e8daf1-774c-49c2-bfe2-131bc252a307",
+      "createdAt": "2026-12-03T10:30:20.082Z",
+      "updatedAt": "2026-12-03T10:33:06.535Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
