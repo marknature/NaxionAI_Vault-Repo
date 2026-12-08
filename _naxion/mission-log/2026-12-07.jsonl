@@ -1,0 +1,48 @@
+{"ts":"2026-12-07T05:52:03.703Z","kind":"progress","text":"Starting plan: 0 steps —"}
+{"ts":"2026-12-07T05:58:27.849Z","kind":"progress","text":"Starting plan: 2 steps — Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-07T05:58:27.877Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (2ms)","stepId":"1"}
+{"ts":"2026-12-07T05:58:53.935Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (26060ms)","stepId":"0"}
+{"ts":"2026-12-07T06:00:04.268Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
+{"ts":"2026-12-07T06:00:04.478Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (0ms)","stepId":"0"}
+{"ts":"2026-12-07T06:00:04.496Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (12ms)","stepId":"1"}
+{"ts":"2026-12-07T06:00:24.913Z","kind":"progress","text":"Starting plan: 0 steps —"}
+{"ts":"2026-12-07T06:01:32.832Z","kind":"progress","text":"Starting plan: 2 steps — Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-07T06:01:33.600Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (17ms)","stepId":"1"}
+{"ts":"2026-12-07T06:02:58.074Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (84476ms)","stepId":"0"}
+{"ts":"2026-12-07T06:04:14.147Z","kind":"progress","text":"Starting plan: 1 step — Reading Gmail for \"newer_than:7d\""}
+{"ts":"2026-12-07T06:04:14.157Z","kind":"progress","text":"Step \"Reading Gmail for \"newer_than:7d\"\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-07T06:04:22.450Z","kind":"progress","text":"Starting plan: 3 steps — Reading Gmail for \"newer_than:7d\", Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-07T06:04:22.455Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (0ms)","stepId":"2"}
+{"ts":"2026-12-07T06:04:35.108Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (12653ms)","stepId":"1"}
+{"ts":"2026-12-07T06:04:35.109Z","kind":"progress","text":"Starting plan: 4 steps — Reading Gmail for \"newer_than:7d\", Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-07T06:06:05.152Z","kind":"blocker","text":"Step \"Asking a peer to review the draft\" failed: peer.review wall-time cap (90s) exceeded — kept the existing draft","stepId":"3"}
+{"ts":"2026-12-07T07:00:02.704Z","kind":"progress","text":"Starting plan: 1 step — vault.search"}
+{"ts":"2026-12-07T07:00:02.803Z","kind":"progress","text":"Step \"vault.search\" succeeded (17ms)","stepId":"0"}
+{"ts":"2026-12-07T07:00:30.349Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Plan content calendar slots for personal + Variety & Co accounts for the week; k…\" — vault + web"}
+{"ts":"2026-12-07T07:00:36.782Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Weekly trend brief across brands and industry; name disagreements between perspe…\" — vault + web"}
+{"ts":"2026-12-07T07:01:08.728Z","kind":"progress","text":"Step \"Researching \"Weekly trend brief across brands and industry; name disagreements between perspe…\" — vault + web\" succeeded (31868ms)","stepId":"0"}
+{"ts":"2026-12-07T07:01:08.734Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Weekly trend brief across brands and industry; name disagreements between perspe…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-07T07:01:08.738Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-12-07T07:01:44.045Z","kind":"progress","text":"Step \"Researching \"Plan content calendar slots for personal + Variety & Co accounts for the week; k…\" — vault + web\" succeeded (73691ms)","stepId":"0"}
+{"ts":"2026-12-07T07:01:44.047Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Plan content calendar slots for personal + Variety & Co accounts for the week; k…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-07T07:01:44.052Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (0ms)","stepId":"2"}
+{"ts":"2026-12-07T07:02:49.333Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (100595ms)","stepId":"1"}
+{"ts":"2026-12-07T07:02:49.334Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Weekly trend brief across brands and industry; name disagreements between perspe…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-07T07:02:55.478Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (71426ms)","stepId":"1"}
+{"ts":"2026-12-07T07:03:34.656Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (45318ms)","stepId":"3"}
+{"ts":"2026-12-07T08:00:26.447Z","kind":"progress","text":"Starting plan: 2 steps — Listing connected databases, connector.list"}
+{"ts":"2026-12-07T08:00:26.517Z","kind":"progress","text":"Step \"Listing connected databases\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-07T08:00:26.518Z","kind":"progress","text":"Step \"connector.list\" succeeded (1ms)","stepId":"1"}
+{"ts":"2026-12-07T08:00:51.524Z","kind":"progress","text":"Starting plan: 4 steps — Listing connected databases, connector.list, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-07T08:00:51.530Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"3"}
+{"ts":"2026-12-07T08:01:41.409Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (49880ms)","stepId":"2"}
+{"ts":"2026-12-07T10:00:39.930Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web"}
+{"ts":"2026-12-07T10:03:16.559Z","kind":"progress","text":"Step \"Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web\" succeeded (156612ms)","stepId":"0"}
+{"ts":"2026-12-07T10:03:16.684Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-07T10:03:16.780Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (8ms)","stepId":"2"}
+{"ts":"2026-12-07T10:03:46.773Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (30000ms)","stepId":"1"}
+{"ts":"2026-12-07T15:00:14.923Z","kind":"progress","text":"Starting plan: 1 step — org.approvals_pending"}
+{"ts":"2026-12-07T15:00:14.927Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
+{"ts":"2026-12-07T15:00:14.935Z","kind":"progress","text":"Step \"org.approvals_pending\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-07T15:00:14.997Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (0ms)","stepId":"0"}
+{"ts":"2026-12-07T15:00:14.999Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (1ms)","stepId":"1"}

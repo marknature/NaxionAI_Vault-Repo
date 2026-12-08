@@ -1,12 +1,12 @@
 {
-  "totalFlags": 82,
-  "upvotes": 51,
-  "downvotes": 31,
-  "rate": 0.6219512195121951,
+  "totalFlags": 87,
+  "upvotes": 55,
+  "downvotes": 32,
+  "rate": 0.632183908045977,
   "topCategories": [
     {
       "category": "accuracy",
-      "count": 55
+      "count": 60
     },
     {
       "category": "other",
@@ -14,6 +14,91 @@
     }
   ],
   "recentFlags": [
+    {
+      "jobId": "40b2ef10-9903-45fb-b549-e82825de49b7",
+      "rating": "up",
+      "score": 0.83,
+      "category": "accuracy",
+      "template": "daily-briefing",
+      "taskKind": "operations:daily-briefing",
+      "axes": {
+        "factuality_risk": 0.2,
+        "citation_coverage": 1,
+        "persona_fit": 0.9,
+        "prompt_alignment": 0.6
+      },
+      "note": "auto · quality.check",
+      "source": "auto",
+      "ts": "2026-12-08T06:31:49.679Z"
+    },
+    {
+      "jobId": "2e4157af-41fb-4ea2-add9-6e516f4513fc",
+      "rating": "up",
+      "score": 0.93,
+      "category": "accuracy",
+      "template": "daily-briefing",
+      "taskKind": "operations:daily-briefing",
+      "axes": {
+        "factuality_risk": 0.1,
+        "citation_coverage": 1,
+        "persona_fit": 0.9,
+        "prompt_alignment": 0.95
+      },
+      "note": "auto · quality.check",
+      "source": "auto",
+      "ts": "2026-12-07T06:05:14.521Z"
+    },
+    {
+      "jobId": "6be347ad-ab43-4d1f-a09d-1db52f838a4b",
+      "rating": "down",
+      "score": 0.6,
+      "category": "accuracy",
+      "template": "daily-briefing",
+      "taskKind": "operations:daily-briefing",
+      "axes": {
+        "factuality_risk": 0.3,
+        "citation_coverage": 1,
+        "persona_fit": 0.45,
+        "prompt_alignment": 0.4
+      },
+      "note": "auto · quality.check",
+      "source": "auto",
+      "ts": "2026-12-07T06:00:24.875Z"
+    },
+    {
+      "jobId": "857522f2-8a88-4e45-9711-0d988dabe95a",
+      "rating": "up",
+      "score": 0.85,
+      "category": "accuracy",
+      "template": "daily-briefing",
+      "taskKind": "operations:daily-briefing",
+      "axes": {
+        "factuality_risk": 0.35,
+        "citation_coverage": 1,
+        "persona_fit": 0.9,
+        "prompt_alignment": 0.95
+      },
+      "note": "auto · quality.check",
+      "source": "auto",
+      "ts": "2026-12-06T05:46:28.701Z"
+    },
+    {
+      "jobId": "6d8713de-e2aa-4307-8776-907db71a5fe3",
+      "rating": "up",
+      "score": 0.97,
+      "category": "accuracy",
+      "template": "daily-briefing",
+      "taskKind": "operations:daily-briefing",
+      "axes": {
+        "factuality_risk": 0,
+        "citation_coverage": 1,
+        "persona_fit": 0.9,
+        "prompt_alignment": 0.95
+      },
+      "note": "auto · quality.check",
+      "source": "auto",
+      "ts": "2026-12-05T05:48:53.122Z"
+    },
     {
       "jobId": "676768de-0c4e-4567-8d71-b038dd741ed1",
       "rating": "down",
@@ -268,91 +353,6 @@
       "note": "auto · quality.check",
       "source": "auto",
       "ts": "2026-11-15T09:06:42.320Z"
-    },
-    {
-      "jobId": "6ecd8b6c-f89c-4428-9382-bbf79b4fc9c2",
-      "rating": "up",
-      "score": 0.78,
-      "category": "accuracy",
-      "template": "daily-briefing",
-      "taskKind": "operations:daily-briefing",
-      "axes": {
-        "factuality_risk": 0.25,
-        "citation_coverage": 1,
-        "persona_fit": 0.7,
-        "prompt_alignment": 0.8
-      },
-      "note": "auto · quality.check",
-      "source": "auto",
-      "ts": "2026-11-15T05:52:30.082Z"
-    },
-    {
-      "jobId": "b6ed674f-5ee8-4817-bf8b-640cbf379f1e",
-      "rating": "down",
-      "score": 0.51,
-      "category": "accuracy",
-      "template": "general-task",
-      "taskKind": "insights:general-task",
-      "axes": {
-        "factuality_risk": 1,
-        "citation_coverage": 1,
-        "persona_fit": 0.6,
-        "prompt_alignment": 0.7
-      },
-      "note": "auto · quality.check",
-      "source": "auto",
-      "ts": "2026-11-14T09:48:06.718Z"
-    },
-    {
-      "jobId": "0336d19a-93f0-4f8f-ae06-c4fff1af767f",
-      "rating": "down",
-      "score": 0.55,
-      "category": "accuracy",
-      "template": "general-task",
-      "taskKind": "insights:general-task",
-      "axes": {
-        "factuality_risk": 0.7,
-        "citation_coverage": 0.6428571428571428,
-        "persona_fit": 0.6,
-        "prompt_alignment": 0.8
-      },
-      "note": "auto · quality.check",
-      "source": "auto",
-      "ts": "2026-11-13T10:55:12.852Z"
-    },
-    {
-      "jobId": "d2e7e5ba-7e06-415f-ae11-95000af38e9c",
-      "rating": "down",
-      "score": 0.47,
-      "category": "accuracy",
-      "persona": "Naxie",
-      "taskKind": "naxie:converse",
-      "axes": {
-        "factuality_risk": 0.7,
-        "citation_coverage": 0.4,
-        "persona_fit": 0.6,
-        "prompt_alignment": 0.7
-      },
-      "note": "auto · quality.check",
-      "source": "auto",
-      "ts": "2026-11-10T16:16:01.877Z"
-    },
-    {
-      "jobId": "85368839-37a9-4770-b5cf-f16c38d2cf69",
-      "rating": "down",
-      "score": 0.55,
-      "category": "accuracy",
-      "persona": "Naxie",
-      "taskKind": "naxie:converse",
-      "axes": {
-        "factuality_risk": 0.7,
-        "citation_coverage": 1,
-        "persona_fit": 0.6,
-        "prompt_alignment": 0.4
-      },
-      "note": "auto · quality.check",
-      "source": "auto",
-      "ts": "2026-11-10T15:03:09.306Z"
     }
   ]
 }

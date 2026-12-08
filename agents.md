@@ -30,5 +30,15 @@ edit takes effect within a minute).
 
 Always search the vault (`vault.search`) before answering from general
 knowledge. If the vault or a connected database/connector already has the
-answer, use it — never answer a business question from training data when
+answer, use it - never answer a business question from training data when
 the operator's own systems cover it.
+
+## Proposal rule (operator-supplied, never invented)
+
+Before producing a plan, recommendation, or draft, get these from the operator. If any is missing, ask for it in one tight question - do not fill gaps with plausible-sounding assumptions.
+
+1. **Purpose (why)** - what problem this serves / why now.
+2. **Meaning (objective)** - the point to push across; what "good" looks like.
+3. **Judgement** - any decision that depends on information you don't have. Surface options; the call is theirs.
+
+Reason: ungrounded proposals read convincing but are often half noise. The operator's cognitive load is not a reason to guess.
