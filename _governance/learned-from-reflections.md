@@ -6,6 +6,72 @@ Auto-generated from `_naxion/reflections/*.md`. Each daily reflection's *What we
 
 ---
 
+## 2026-12-13
+
+### Went wrong
+- No failures, slow templates, or weak skill picks recorded — quiet night.
+
+### Try next
+- Re-run `POST /api/reflection/run` once the LLM backend is healthy to replace this deterministic digest with a full synthesis.
+
+## 2026-12-12
+
+### Went wrong
+- 4 `insights:general-task` tasks recorded 0 ok, 0 failed, 0 rejected — they appear stuck or unaccounted for in success metrics
+- `weekly-rollup`, `weekly-improvement`, and `general-task` templates all show 0s average duration, suggesting they may be no-ops or skipping work
+
+### Try next
+- Investigate the 4 `insights:general-task` tasks: check logs to determine if they're pending, skipped, or silently failing
+- Audit `weekly-rollup` and `weekly-improvement` templates — verify they're producing output; 0s duration suggests empty execution
+- Add explicit success/failure tracking to `general-task` template so these 4 tasks don't fall into an unmeasured bucket
+- Consider splitting pipeline into named sub-steps for observability; 27 opaque "pipeline" runs hide which stage consumes the 69s average
+
+## 2026-12-11
+
+### Went wrong
+- 4 `insights:general-task` tasks recorded with 0 ok, 0 failed, avg 0s — neither succeeded nor failed; appears to be a tracking gap (tasks created but not executed or not attributed)
+
+### Try next
+- Consider consolidating the 12 single-run operational templates into a parameterized daily-operations pipeline to reduce template sprawl
+- Add a guard to mark tasks as "skipped" or "no-op" with a reason when duration ≈ 0s for non-trivial templates
+- Investigate the 4 `insights:general-task` entries: check if they're orphaned queue items, misrouted delegations, or a metrics collection bug
+
+## 2026-12-10
+
+### Went wrong
+- "tool:db.query step failed 1/1 runs" — 1x (templates: general-task).
+- `general-task` averaged 3178.6s over 3 run(s) — over the 600s perf budget.
+- `daily-briefing` averaged 940.5s over 1 run(s) — over the 600s perf budget.
+- `events-competition-scan` averaged 920.9s over 1 run(s) — over the 600s perf budget.
+- `africa-ai-news` averaged 846.6s over 1 run(s) — over the 600s perf budget.
+- `innovation-scan` averaged 723.3s over 1 run(s) — over the 600s perf budget.
+- Skill picker weak on `one-on-one-prep`: avg score 15 (keyword-only) over 1 run(s).
+- Skill picker weak on `brief-writing`: avg score 15 (keyword-only) over 1 run(s).
+
+### Try next
+- Split `general-task` into parallel sub-agents or trim its heaviest steps — it is the fleet bottleneck at ~53 min/run.
+- Investigate tool `db.query`: 1/1 step runs failed — check its error output before the next scheduled run.
+- Enrich the `one-on-one-prep` skill metadata (intent phrases) so the picker stops matching on keywords alone.
+
+## 2026-12-09
+
+### Went wrong
+- Nothing failed. No errors recorded across any task kind or tool.
+
+### Try next
+- Add at least one employee delegation to test peer routing and skill picker telemetry
+- Consider consolidating the 4 meta tasks (reflection, todo-brief, system-audit, innovation-scan) into a single daily meta-run to reduce scheduler overhead
+- Investigate africa-tech-alerts pipeline (233s) — verify if the 232s+ steps are necessary or can be parallelized/cached
+
+## 2026-12-08
+
+### Went wrong
+- 1 task failed in "events-competition-scan" template.
+
+### Try next
+- Investigate why "events-competition-scan" is failing.
+- Optimize or retry the "events-competition-scan" task.
+
 ## 2026-12-07
 
 ### Went wrong
@@ -188,14 +254,6 @@ Auto-generated from `_naxion/reflections/*.md`. Each daily reflection's *What we
 ### Try next
 - No immediate changes are needed as all tasks succeeded and the job performance is within expected ranges.
 
-## 2026-11-20
-
-### Went wrong
-- No failures, slow templates, or weak skill picks recorded — quiet night.
-
-### Try next
-- Re-run `POST /api/reflection/run` once the LLM backend is healthy to replace this deterministic digest with a full synthesis.
-
 ## 2026-11-19
 
 ### Went wrong
@@ -246,48 +304,3 @@ Auto-generated from `_naxion/reflections/*.md`. Each daily reflection's *What we
 ### Try next
 - Ensure peer reviews are scheduled and run regularly.
 - Investigate why "pipeline" and "security.scan" are running very quickly, especially if they are not expected to be synchronous.
-
-## 2026-11-13
-
-### Try next
-- Consider reducing the frequency or disabling the "peer.review" tool if it is not providing value.
-- Optimize the "pipeline" tool to reduce its average duration.
-- Investigate why the "security.scan" tool is consistently zero duration.
-
-## 2026-11-12
-
-### Try next
-- Investigate why the peer review tool failed once.
-- Optimize the evening-recap task to reduce its average duration.
-- Consider running the peer review tool more frequently to ensure it doesn't fail again.
-
-## 2026-11-11
-
-### Try next
-- Consider using a different template or tool for the tasks that are taking the most time.
-- Optimize the longest tasks to reduce their duration.
-- Investigate why some tasks are taking so long, especially the ones lasting over 1000 seconds.
-
-## 2026-11-10
-
-### Went wrong
-- 1 instance of "aborted: server received SIGINT" in template "general-task".
-
-### Try next
-- Investigate why "general-task" is failing.
-- Consider optimizing pipeline jobs to reduce their average duration.
-
-## 2026-11-09
-
-### Went wrong
-- No failures reported.
-
-### Try next
-- Investigate why "research.deep" and "pipeline" steps are consistently slow.
-- Optimize "peer.review" and "integration.gmail.read" templates.
-
-## 2026-11-08
-
-### Try next
-- Investigate why job cdc6e34a is consistently taking a long time.
-- Consider optimizing or parallelizing the pipeline job to reduce its duration.

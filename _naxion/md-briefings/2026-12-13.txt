@@ -1,0 +1,1 @@
+Good morning. Naxie here, your Managing Director. Health is 73 out of 100 — Stable — some dormant areas and a few fixes worth doing. We have 37 dormant items and 3 findings to review, including 1 improvements and 2 possible cleanup candidates. Top priority: Duplicate content: 3 files share hash e9f82bf1084f. Check Daily Reports for the full MD audit.

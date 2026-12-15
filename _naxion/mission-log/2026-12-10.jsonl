@@ -1,0 +1,17 @@
+{"ts":"2026-12-10T05:52:59.543Z","kind":"progress","text":"Starting plan: 0 steps —"}
+{"ts":"2026-12-10T06:00:14.100Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
+{"ts":"2026-12-10T06:00:14.309Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (129ms)","stepId":"0"}
+{"ts":"2026-12-10T06:00:14.388Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (71ms)","stepId":"1"}
+{"ts":"2026-12-10T06:00:48.733Z","kind":"progress","text":"Starting plan: 1 step — Reading Gmail for \"newer_than:7d\""}
+{"ts":"2026-12-10T06:00:48.771Z","kind":"progress","text":"Step \"Reading Gmail for \"newer_than:7d\"\" succeeded (7ms)","stepId":"0"}
+{"ts":"2026-12-10T07:00:27.072Z","kind":"progress","text":"Starting plan: 1 step — vault.search"}
+{"ts":"2026-12-10T07:00:27.184Z","kind":"progress","text":"Step \"vault.search\" succeeded (51ms)","stepId":"0"}
+{"ts":"2026-12-10T10:00:37.370Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web"}
+{"ts":"2026-12-10T11:00:11.007Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
+{"ts":"2026-12-10T11:00:11.020Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (0ms)","stepId":"0"}
+{"ts":"2026-12-10T11:00:11.024Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (3ms)","stepId":"1"}
+{"ts":"2026-12-10T15:00:07.425Z","kind":"progress","text":"Starting plan: 1 step — org.approvals_pending"}
+{"ts":"2026-12-10T15:00:07.498Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
+{"ts":"2026-12-10T15:00:07.518Z","kind":"progress","text":"Step \"org.approvals_pending\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-10T15:00:07.784Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (0ms)","stepId":"0"}
+{"ts":"2026-12-10T15:00:07.787Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (1ms)","stepId":"1"}

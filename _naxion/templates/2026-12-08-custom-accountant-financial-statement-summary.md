@@ -2,7 +2,7 @@
 type: template
 title: Financial statement summary (custom-accountant-financial-statement-summary)
 slug: custom-accountant-financial-statement-summary
-created: 2026-12-08T22:31:40.766Z
+created: 2026-12-08T22:47:05.558Z
 templateId: custom-accountant-financial-statement-summary
 role: Custom
 originTask: Prepare a P&L or cash-position summary from the figures provided. Lead with the headline number, then the make-up by line, then anything unusual. Tie out to the cent and state assumptions about the chart of accounts.
