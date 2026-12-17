@@ -35198,3 +35198,5 @@
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"Anything else (ad-hoc task)","detail":"","jobId":"cb5243ff-2e19-4c0a-95bc-3dcfc13779a1","result":"success","id":"mxr5sefo-39","ts":"2026-12-17T06:08:57.108Z"}
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"Anything else (ad-hoc task)","detail":"","jobId":"57ba7887-660f-4e8a-9b88-e3757d93587e","result":"success","id":"mxr5sefu-40","ts":"2026-12-17T06:08:57.114Z"}
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"Anything else (ad-hoc task)","detail":"","jobId":"60fb5e2e-bab4-409a-9cb0-290197fb077a","result":"success","id":"mxr5seg0-41","ts":"2026-12-17T06:08:57.120Z"}
+{"level":"info","actor":"naxie","action":"job.insights:general-task","target":"general-task","detail":"Anything else (ad-hoc task)","jobId":"bac8dbfb-e382-43f7-a404-e75296d7468a","result":"success","id":"mxr5tuzd-42","ts":"2026-12-17T06:10:05.209Z"}
+{"level":"info","actor":"scheduler","action":"org_task.done","target":"Anything else (ad-hoc task)","detail":"","jobId":"bac8dbfb-e382-43f7-a404-e75296d7468a","result":"success","id":"mxr5tuzi-43","ts":"2026-12-17T06:10:05.214Z"}
