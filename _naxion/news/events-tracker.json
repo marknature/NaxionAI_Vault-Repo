@@ -1,17 +1,17 @@
 [
  {
-  "name": "TOP PICK: GDG Harare presents DevFest Harare: Building in the Agentic Era — a unique opportunity to learn and network w",
-  "deadline": "2026-12-02",
-  "url": "https://gdg.community.dev/events/details/google-gdg-harare-presents-devfest-harare-building-in-the-agentic-era/"
- },
- {
-  "name": "TOP PICK: **UC Berkeley AI Hackathon 2026** — Come join us at the world's largest AI hackathon (registration deadline)",
-  "deadline": "2026-12-07",
-  "url": "https://ai-hackathon-2026.devpost.com/"
- },
- {
   "name": "TechCabal Builder's List 2025",
   "deadline": "2026-12-10",
   "url": "https://techcabal.com/2026/12/08/techcabal-daily-builders-assemble/"
+ },
+ {
+  "name": "TOP PICK: Africa AiPreneur Prize — continent's biggest AI startup purse ($300k) with Cassava/AISCA backing; application",
+  "deadline": "2026-12-17",
+  "url": "https://www.techinafrica.com/cassava-technologies-and-aisca-launch-the-africa-aipreneur-prize-with-300k-for-the-winning-ai-startup/"
+ },
+ {
+  "name": "Fireworks Ultra-fast Buildathon",
+  "deadline": "2026-12-16",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
  }
 ]
