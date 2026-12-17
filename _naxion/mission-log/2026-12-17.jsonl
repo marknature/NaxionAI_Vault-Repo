@@ -3,3 +3,7 @@
 {"ts":"2026-12-17T05:00:23.744Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (0ms)","stepId":"1"}
 {"ts":"2026-12-17T05:00:23.748Z","kind":"progress","text":"Step \"org.approvals_pending\" succeeded (2ms)","stepId":"2"}
 {"ts":"2026-12-17T05:00:23.752Z","kind":"progress","text":"Step \"calendar.read_today\" succeeded (2ms)","stepId":"3"}
+{"ts":"2026-12-17T05:45:16.794Z","kind":"progress","text":"Starting plan: 0 steps —"}
+{"ts":"2026-12-17T05:45:45.356Z","kind":"progress","text":"Starting plan: 2 steps — Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-17T05:45:45.385Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (5ms)","stepId":"1"}
+{"ts":"2026-12-17T05:46:38.533Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (53153ms)","stepId":"0"}
