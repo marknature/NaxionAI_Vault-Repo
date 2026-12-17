@@ -29,3 +29,40 @@
 {"ts":"2026-12-15T11:00:05.995Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
 {"ts":"2026-12-15T11:00:06.010Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (1ms)","stepId":"0"}
 {"ts":"2026-12-15T11:00:06.013Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (2ms)","stepId":"1"}
+{"ts":"2026-12-15T21:14:08.324Z","kind":"progress","text":"Starting plan: 2 steps — audit.taint_source, ollama.generate"}
+{"ts":"2026-12-15T21:14:08.331Z","kind":"progress","text":"Step \"audit.taint_source\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-15T21:14:08.335Z","kind":"progress","text":"Step \"ollama.generate\" succeeded (1ms)","stepId":"1"}
+{"ts":"2026-12-15T21:14:08.337Z","kind":"progress","text":"Starting plan: 1 step — ollama.generate"}
+{"ts":"2026-12-15T21:14:08.339Z","kind":"progress","text":"Step \"ollama.generate\" succeeded (0ms)","stepId":"0"}
+{"ts":"2026-12-15T21:14:46.151Z","kind":"progress","text":"Starting plan: 1 step — Reading Gmail for \"newer_than:7d\""}
+{"ts":"2026-12-15T21:14:46.159Z","kind":"progress","text":"Step \"Reading Gmail for \"newer_than:7d\"\" succeeded (3ms)","stepId":"0"}
+{"ts":"2026-12-15T21:14:46.553Z","kind":"progress","text":"Starting plan: 3 steps — Reading Gmail for \"newer_than:7d\", Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-15T21:14:46.561Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (4ms)","stepId":"2"}
+{"ts":"2026-12-15T21:14:46.567Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (7ms)","stepId":"1"}
+{"ts":"2026-12-15T21:14:46.633Z","kind":"progress","text":"Starting plan: 1 step — Reading Gmail for \"newer_than:7d\""}
+{"ts":"2026-12-15T21:14:46.637Z","kind":"progress","text":"Step \"Reading Gmail for \"newer_than:7d\"\" succeeded (2ms)","stepId":"0"}
+{"ts":"2026-12-15T21:14:46.648Z","kind":"progress","text":"Starting plan: 3 steps — Reading Gmail for \"newer_than:7d\", Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-15T21:14:46.651Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (0ms)","stepId":"2"}
+{"ts":"2026-12-15T21:14:46.652Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (2ms)","stepId":"1"}
+{"ts":"2026-12-15T21:14:57.544Z","kind":"progress","text":"Starting plan: 1 step — Reading Gmail for \"newer_than:7d\""}
+{"ts":"2026-12-15T21:14:57.549Z","kind":"progress","text":"Step \"Reading Gmail for \"newer_than:7d\"\" succeeded (2ms)","stepId":"0"}
+{"ts":"2026-12-15T21:14:57.707Z","kind":"progress","text":"Starting plan: 3 steps — Reading Gmail for \"newer_than:7d\", Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-15T21:14:57.716Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (5ms)","stepId":"2"}
+{"ts":"2026-12-15T21:14:57.718Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (7ms)","stepId":"1"}
+{"ts":"2026-12-15T21:15:08.325Z","kind":"progress","text":"Starting plan: 2 steps — email.read, Writing $step_0.subject"}
+{"ts":"2026-12-15T21:15:08.331Z","kind":"progress","text":"Step \"email.read\" succeeded (2ms)","stepId":"0"}
+{"ts":"2026-12-15T21:15:08.334Z","kind":"progress","text":"Step \"Writing $step_0.subject\" succeeded (1ms)","stepId":"1"}
+{"ts":"2026-12-15T21:15:08.552Z","kind":"progress","text":"Starting plan: 4 steps — email.read, Writing $step_0.subject, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-15T21:15:08.557Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (3ms)","stepId":"3"}
+{"ts":"2026-12-15T21:15:08.559Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (5ms)","stepId":"2"}
+{"ts":"2026-12-15T21:16:11.321Z","kind":"progress","text":"Starting plan: 2 steps — audit.taint_source, ollama.generate"}
+{"ts":"2026-12-15T21:16:11.336Z","kind":"progress","text":"Step \"audit.taint_source\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-15T21:16:11.343Z","kind":"progress","text":"Step \"ollama.generate\" succeeded (0ms)","stepId":"1"}
+{"ts":"2026-12-15T21:16:11.346Z","kind":"progress","text":"Starting plan: 1 step — ollama.generate"}
+{"ts":"2026-12-15T21:16:11.349Z","kind":"progress","text":"Step \"ollama.generate\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-15T21:17:19.621Z","kind":"progress","text":"Starting plan: 2 steps — email.read, Writing $step_0.subject"}
+{"ts":"2026-12-15T21:17:19.625Z","kind":"progress","text":"Step \"email.read\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-15T21:17:19.630Z","kind":"progress","text":"Step \"Writing $step_0.subject\" succeeded (1ms)","stepId":"1"}
+{"ts":"2026-12-15T21:17:19.861Z","kind":"progress","text":"Starting plan: 4 steps — email.read, Writing $step_0.subject, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-15T21:17:19.874Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (5ms)","stepId":"3"}
+{"ts":"2026-12-15T21:17:19.877Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (8ms)","stepId":"2"}

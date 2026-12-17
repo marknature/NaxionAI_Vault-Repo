@@ -1,36 +1,35 @@
 {
-  "updatedAt": "2026-12-14T19:35:37.850Z",
+  "updatedAt": "2026-12-16T18:25:17.209Z",
   "entries": {
     "reflection:daily": {
       "template": "reflection:daily",
-      "totalRuns": 64,
+      "totalRuns": 65,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 2991,
+      "avgDurationSec": 41.9,
       "topError": "",
-      "remedy": "prior runs of this type are SLOW (avg ~2991s vs a 600s budget) — split the work into parallel independent sub-agents and avoid unnecessarily heavy steps.",
-      "lastSeen": "2026-12-11",
-      "slow": true
+      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
+      "lastSeen": "2026-12-15"
     },
     "innovation-scan": {
       "template": "innovation-scan",
-      "totalRuns": 247,
+      "totalRuns": 252,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 84.9,
+      "avgDurationSec": 50,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-15"
     },
     "todo-brief": {
       "template": "todo-brief",
-      "totalRuns": 92,
+      "totalRuns": 94,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 2.5,
+      "avgDurationSec": 0.1,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-15"
     },
     "weekly-rollup": {
       "template": "weekly-rollup",
@@ -44,43 +43,46 @@
     },
     "system-audit": {
       "template": "system-audit",
-      "totalRuns": 107,
+      "totalRuns": 109,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 46.3,
+      "avgDurationSec": 73.4,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-15"
     },
     "africa-ai-news": {
       "template": "africa-ai-news",
-      "totalRuns": 126,
+      "totalRuns": 129,
       "totalFailed": 5,
       "failureRate": 0.04,
-      "avgDurationSec": 154.6,
+      "avgDurationSec": 764.4,
       "topError": "terminated",
-      "remedy": "prior runs of this type failed ~4% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-12"
+      "remedy": "prior runs of this type are SLOW (avg ~764s vs a 600s budget) — split the work into parallel independent sub-agents and avoid unnecessarily heavy steps.",
+      "lastSeen": "2026-12-15",
+      "slow": true
     },
     "world-ai-news": {
       "template": "world-ai-news",
-      "totalRuns": 86,
+      "totalRuns": 89,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 198.6,
+      "avgDurationSec": 937.5,
       "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-13"
+      "remedy": "prior runs of this type are SLOW (avg ~938s vs a 600s budget) — split the work into parallel independent sub-agents and avoid unnecessarily heavy steps.",
+      "lastSeen": "2026-12-15",
+      "slow": true
     },
     "daily-briefing": {
       "template": "daily-briefing",
-      "totalRuns": 101,
+      "totalRuns": 105,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 273.5,
+      "avgDurationSec": 1201.9,
       "topError": "tool:peer.review step failed 1/1 runs",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-13"
+      "remedy": "prior runs of this type are SLOW (avg ~1202s vs a 600s budget) — split the work into parallel independent sub-agents and avoid unnecessarily heavy steps.",
+      "lastSeen": "2026-12-15",
+      "slow": true
     },
     "weekly-improvement": {
       "template": "weekly-improvement",
@@ -94,43 +96,45 @@
     },
     "general-task": {
       "template": "general-task",
-      "totalRuns": 82,
+      "totalRuns": 90,
       "totalFailed": 4,
-      "failureRate": 0.05,
-      "avgDurationSec": 0,
+      "failureRate": 0.04,
+      "avgDurationSec": 1967.1,
       "topError": "tool:db.query step failed 1/1 runs",
-      "remedy": "prior runs of this type failed ~5% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-13"
+      "remedy": "prior runs of this type are SLOW (avg ~1967s vs a 600s budget) — split the work into parallel independent sub-agents and avoid unnecessarily heavy steps.",
+      "lastSeen": "2026-12-15",
+      "slow": true
     },
     "events-competition-scan": {
       "template": "events-competition-scan",
-      "totalRuns": 79,
+      "totalRuns": 82,
       "totalFailed": 5,
       "failureRate": 0.06,
-      "avgDurationSec": 81.6,
+      "avgDurationSec": 931.5,
       "topError": "Timed out after N min (watchdog)",
-      "remedy": "prior runs of this type TIMED OUT — split the work into parallel independent sub-agents rather than one long serial chain, prefer cached/cheaper paths (e.g. db schema cache), and avoid unnecessarily heavy steps.",
-      "lastSeen": "2026-12-12"
+      "remedy": "prior runs of this type are SLOW (avg ~932s vs a 600s budget) — split the work into parallel independent sub-agents and avoid unnecessarily heavy steps.",
+      "lastSeen": "2026-12-15",
+      "slow": true
     },
     "deadline-reminders": {
       "template": "deadline-reminders",
-      "totalRuns": 68,
+      "totalRuns": 70,
       "totalFailed": 0,
       "failureRate": 0,
       "avgDurationSec": 0.1,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-15"
     },
     "evening-recap": {
       "template": "evening-recap",
-      "totalRuns": 65,
+      "totalRuns": 67,
       "totalFailed": 2,
       "failureRate": 0.03,
-      "avgDurationSec": 38.4,
+      "avgDurationSec": 68.7,
       "topError": "This operation was aborted",
       "remedy": "prior runs of this type TIMED OUT — split the work into parallel independent sub-agents rather than one long serial chain, prefer cached/cheaper paths (e.g. db schema cache), and avoid unnecessarily heavy steps.",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-15"
     },
     "weekend-digest": {
       "template": "weekend-digest",
@@ -144,13 +148,13 @@
     },
     "africa-tech-alerts": {
       "template": "africa-tech-alerts",
-      "totalRuns": 75,
+      "totalRuns": 77,
       "totalFailed": 3,
       "failureRate": 0.04,
-      "avgDurationSec": 132.4,
+      "avgDurationSec": 117.1,
       "topError": "Timed out after N min (watchdog)",
       "remedy": "prior runs of this type TIMED OUT — split the work into parallel independent sub-agents rather than one long serial chain, prefer cached/cheaper paths (e.g. db schema cache), and avoid unnecessarily heavy steps.",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-15"
     },
     "board:md-weekly": {
       "template": "board:md-weekly",
@@ -161,86 +165,6 @@
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
       "lastSeen": "2026-12-06"
-    },
-    "flow:dc150e4b": {
-      "template": "flow:dc150e4b",
-      "totalRuns": 2,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-15"
-    },
-    "flow:cd2f4930": {
-      "template": "flow:cd2f4930",
-      "totalRuns": 2,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-15"
-    },
-    "flow:1feb3597": {
-      "template": "flow:1feb3597",
-      "totalRuns": 2,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-15"
-    },
-    "flow:a1319620": {
-      "template": "flow:a1319620",
-      "totalRuns": 2,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-15"
-    },
-    "flow:ce089759": {
-      "template": "flow:ce089759",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-15"
-    },
-    "flow:9d1c737d": {
-      "template": "flow:9d1c737d",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0.1,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-15"
-    },
-    "flow:ba1b2bbd": {
-      "template": "flow:ba1b2bbd",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-15"
-    },
-    "flow:36263619": {
-      "template": "flow:36263619",
-      "totalRuns": 1,
-      "totalFailed": 0,
-      "failureRate": 0,
-      "avgDurationSec": 0,
-      "topError": "",
-      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-11-15"
     },
     "flow:d3060a13": {
       "template": "flow:d3060a13",
@@ -941,6 +865,66 @@
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
       "lastSeen": "2026-12-08"
+    },
+    "flow:3125b55b": {
+      "template": "flow:3125b55b",
+      "totalRuns": 1,
+      "totalFailed": 0,
+      "failureRate": 0,
+      "avgDurationSec": 0.1,
+      "topError": "",
+      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
+      "lastSeen": "2026-12-14"
+    },
+    "flow:3cbeb595": {
+      "template": "flow:3cbeb595",
+      "totalRuns": 1,
+      "totalFailed": 0,
+      "failureRate": 0,
+      "avgDurationSec": 0,
+      "topError": "",
+      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
+      "lastSeen": "2026-12-14"
+    },
+    "flow:5a9ca7ee": {
+      "template": "flow:5a9ca7ee",
+      "totalRuns": 1,
+      "totalFailed": 0,
+      "failureRate": 0,
+      "avgDurationSec": 0.1,
+      "topError": "",
+      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
+      "lastSeen": "2026-12-15"
+    },
+    "flow:4e0e4d01": {
+      "template": "flow:4e0e4d01",
+      "totalRuns": 1,
+      "totalFailed": 0,
+      "failureRate": 0,
+      "avgDurationSec": 0,
+      "topError": "",
+      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
+      "lastSeen": "2026-12-15"
+    },
+    "flow:23fcdaa0": {
+      "template": "flow:23fcdaa0",
+      "totalRuns": 1,
+      "totalFailed": 0,
+      "failureRate": 0,
+      "avgDurationSec": 0.1,
+      "topError": "",
+      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
+      "lastSeen": "2026-12-15"
+    },
+    "flow:7ab749a0": {
+      "template": "flow:7ab749a0",
+      "totalRuns": 1,
+      "totalFailed": 0,
+      "failureRate": 0,
+      "avgDurationSec": 0,
+      "topError": "",
+      "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
+      "lastSeen": "2026-12-15"
     }
   }
 }

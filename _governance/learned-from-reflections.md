@@ -6,6 +6,26 @@ Auto-generated from `_naxion/reflections/*.md`. Each daily reflection's *What we
 
 ---
 
+## 2026-12-15
+
+### Went wrong
+- "tool:db.query step failed 1/1 runs" — 1x (templates: general-task)
+
+### Try next
+- Optimize or replace the "tool:db.query" to improve reliability.
+- Investigate why the "tool:db.query" is consistently failing.
+
+## 2026-12-14
+
+### Went wrong
+- Nothing failed. No errors, rejections, or delegations recorded.
+
+### Try next
+- Profile the daily-briefing pipeline: break down its stages to identify which step(s) consume the 53 minutes. Consider parallelizing independent fetches or caching stable sources.
+- Add tool-level timing to the briefing template so future reflections show per-step duration, not just pipeline aggregate.
+- Evaluate whether africa-tech-alerts (254s) and events-competition-scan (70s) can share fetched data to reduce duplicate web calls.
+- Confirm the 0s tasks (deadline-reminders, flow:3cbeb595) are producing expected output — near-zero duration is fine for local logic but worth a quick sanity check.
+
 ## 2026-12-13
 
 ### Went wrong
@@ -286,21 +306,3 @@ Auto-generated from `_naxion/reflections/*.md`. Each daily reflection's *What we
 ### Try next
 - Investigate why the "africa-ai-news" task is taking so long and optimize its performance.
 - Consider reducing the frequency or scope of the "pipeline" task to ensure it doesn't run unnecessarily.
-
-## 2026-11-15
-
-### Went wrong
-- `events-competition-scan` averaged 609.5s over 1 run(s) — over the 600s perf budget.
-- `board:md-weekly` averaged 1637.6s over 1 run(s) — over the 600s perf budget.
-
-### Try next
-- Split `board:md-weekly` into parallel sub-agents or trim its heaviest steps — it is the fleet bottleneck at ~27 min/run.
-
-## 2026-11-14
-
-### Went wrong
-- "tool:peer.review step failed 1/1 runs" — 1x (templates: general-task)
-
-### Try next
-- Ensure peer reviews are scheduled and run regularly.
-- Investigate why "pipeline" and "security.scan" are running very quickly, especially if they are not expected to be synchronous.

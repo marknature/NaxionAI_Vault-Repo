@@ -1,0 +1,79 @@
+{"ts":"2026-12-16T04:54:27.122Z","kind":"progress","text":"Starting plan: 1 step — Querying MongoDB Atlas"}
+{"ts":"2026-12-16T04:54:27.235Z","kind":"blocker","text":"Step \"Querying MongoDB Atlas\" failed: db.query question-mode only supports SQL sources (this source is mongodb) — pass an explicit 'query' document instead","stepId":"0"}
+{"ts":"2026-12-16T04:54:28.075Z","kind":"progress","text":"Starting plan: 1 step — Querying MongoDB Atlas"}
+{"ts":"2026-12-16T04:54:28.097Z","kind":"blocker","text":"Step \"Querying MongoDB Atlas\" failed: db.query question-mode only supports SQL sources (this source is mongodb) — pass an explicit 'query' document instead","stepId":"0"}
+{"ts":"2026-12-16T05:00:00.419Z","kind":"progress","text":"Starting plan: 4 steps — inbox.read_unread, email.list_triage, org.approvals_pending, calendar.read_today"}
+{"ts":"2026-12-16T05:00:00.463Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (10ms)","stepId":"0"}
+{"ts":"2026-12-16T05:00:00.466Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (1ms)","stepId":"1"}
+{"ts":"2026-12-16T05:00:00.470Z","kind":"progress","text":"Step \"org.approvals_pending\" succeeded (2ms)","stepId":"2"}
+{"ts":"2026-12-16T05:00:00.480Z","kind":"progress","text":"Step \"calendar.read_today\" succeeded (1ms)","stepId":"3"}
+{"ts":"2026-12-16T06:07:51.818Z","kind":"progress","text":"Starting plan: 0 steps —"}
+{"ts":"2026-12-16T06:07:52.236Z","kind":"progress","text":"Starting plan: 0 steps —"}
+{"ts":"2026-12-16T06:23:23.874Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web"}
+{"ts":"2026-12-16T06:24:03.389Z","kind":"progress","text":"Starting plan: 2 steps — Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T06:24:03.406Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (4ms)","stepId":"1"}
+{"ts":"2026-12-16T06:25:55.090Z","kind":"progress","text":"Step \"Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web\" succeeded (151153ms)","stepId":"0"}
+{"ts":"2026-12-16T06:26:03.418Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (120015ms)","stepId":"0"}
+{"ts":"2026-12-16T06:26:39.011Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T06:26:39.030Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-12-16T06:27:01.951Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (22921ms)","stepId":"1"}
+{"ts":"2026-12-16T06:27:01.955Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-16T06:27:31.016Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (29051ms)","stepId":"3"}
+{"ts":"2026-12-16T06:27:54.129Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web"}
+{"ts":"2026-12-16T06:28:29.896Z","kind":"progress","text":"Step \"Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web\" succeeded (35755ms)","stepId":"0"}
+{"ts":"2026-12-16T06:28:45.042Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T06:28:45.057Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (2ms)","stepId":"2"}
+{"ts":"2026-12-16T06:29:19.798Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web"}
+{"ts":"2026-12-16T06:29:48.506Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (63450ms)","stepId":"1"}
+{"ts":"2026-12-16T06:29:48.509Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-16T06:29:57.216Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (8699ms)","stepId":"3"}
+{"ts":"2026-12-16T06:30:15.431Z","kind":"progress","text":"Step \"Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web\" succeeded (55618ms)","stepId":"0"}
+{"ts":"2026-12-16T06:30:44.210Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T06:30:44.220Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (2ms)","stepId":"2"}
+{"ts":"2026-12-16T06:31:08.665Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (24445ms)","stepId":"1"}
+{"ts":"2026-12-16T06:31:08.667Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-16T06:31:51.733Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (43047ms)","stepId":"3"}
+{"ts":"2026-12-16T06:32:58.462Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web"}
+{"ts":"2026-12-16T06:33:11.222Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web"}
+{"ts":"2026-12-16T06:33:40.762Z","kind":"progress","text":"Step \"Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web\" succeeded (29532ms)","stepId":"0"}
+{"ts":"2026-12-16T06:33:40.778Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T06:33:40.790Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-12-16T06:33:44.097Z","kind":"progress","text":"Step \"Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web\" succeeded (45620ms)","stepId":"0"}
+{"ts":"2026-12-16T06:34:04.780Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T06:34:04.800Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-12-16T06:34:12.773Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (31983ms)","stepId":"1"}
+{"ts":"2026-12-16T06:34:13.270Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web"}
+{"ts":"2026-12-16T06:34:43.458Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (38659ms)","stepId":"1"}
+{"ts":"2026-12-16T06:34:43.460Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-16T06:34:47.288Z","kind":"progress","text":"Step \"Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web\" succeeded (34006ms)","stepId":"0"}
+{"ts":"2026-12-16T06:34:47.291Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T06:34:47.300Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-12-16T06:35:07.582Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (20283ms)","stepId":"1"}
+{"ts":"2026-12-16T06:35:07.584Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-16T06:35:17.349Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (33881ms)","stepId":"3"}
+{"ts":"2026-12-16T06:35:32.076Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (24484ms)","stepId":"3"}
+{"ts":"2026-12-16T07:00:08.101Z","kind":"progress","text":"Starting plan: 1 step — vault.search"}
+{"ts":"2026-12-16T07:00:08.256Z","kind":"progress","text":"Step \"vault.search\" succeeded (80ms)","stepId":"0"}
+{"ts":"2026-12-16T07:21:21.459Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Fetch and summarize AI news from Americas sources only\" — vault + web"}
+{"ts":"2026-12-16T07:23:48.560Z","kind":"progress","text":"Step \"Researching \"Fetch and summarize AI news from Americas sources only\" — vault + web\" succeeded (147021ms)","stepId":"0"}
+{"ts":"2026-12-16T07:23:48.582Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Fetch and summarize AI news from Americas sources only\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T07:23:48.600Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-12-16T07:24:57.351Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (68752ms)","stepId":"1"}
+{"ts":"2026-12-16T07:24:57.353Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Fetch and summarize AI news from Americas sources only\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-16T07:25:31.614Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (34243ms)","stepId":"3"}
+{"ts":"2026-12-16T08:00:44.761Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Process AP/AR aging; surface overdue items and proposed follow-ups\" — vault + web"}
+{"ts":"2026-12-16T08:03:24.005Z","kind":"progress","text":"Step \"Researching \"Process AP/AR aging; surface overdue items and proposed follow-ups\" — vault + web\" succeeded (159208ms)","stepId":"0"}
+{"ts":"2026-12-16T08:03:24.028Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Process AP/AR aging; surface overdue items and proposed follow-ups\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-16T08:03:24.339Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (2ms)","stepId":"2"}
+{"ts":"2026-12-16T08:04:17.208Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (52870ms)","stepId":"1"}
+{"ts":"2026-12-16T08:04:17.211Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Process AP/AR aging; surface overdue items and proposed follow-ups\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-16T08:04:53.655Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (36425ms)","stepId":"3"}
+{"ts":"2026-12-16T10:00:41.678Z","kind":"progress","text":"Starting plan: 1 step — Researching \"Monitor mentions/comments across accounts; flag what needs a reply; summarise se…\" — vault + web"}
+{"ts":"2026-12-16T11:00:07.862Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
+{"ts":"2026-12-16T11:00:07.877Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (1ms)","stepId":"0"}
+{"ts":"2026-12-16T11:00:07.880Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (2ms)","stepId":"1"}
+{"ts":"2026-12-16T15:00:12.162Z","kind":"progress","text":"Starting plan: 1 step — org.approvals_pending"}
+{"ts":"2026-12-16T15:00:12.167Z","kind":"progress","text":"Starting plan: 2 steps — email.list_triage, inbox.read_unread"}
+{"ts":"2026-12-16T15:00:12.194Z","kind":"progress","text":"Step \"org.approvals_pending\" succeeded (3ms)","stepId":"0"}
+{"ts":"2026-12-16T15:00:12.266Z","kind":"progress","text":"Step \"email.list_triage\" succeeded (0ms)","stepId":"0"}
+{"ts":"2026-12-16T15:00:12.272Z","kind":"progress","text":"Step \"inbox.read_unread\" succeeded (3ms)","stepId":"1"}
