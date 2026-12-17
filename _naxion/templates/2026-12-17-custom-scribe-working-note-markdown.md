@@ -2,7 +2,7 @@
 type: template
 title: Working note (Markdown) (custom-scribe-working-note-markdown)
 slug: custom-scribe-working-note-markdown
-created: 2026-12-17T05:42:53.538Z
+created: 2026-12-17T05:43:18.468Z
 templateId: custom-scribe-working-note-markdown
 role: Custom
 originTask: Write a well-structured Markdown working note on the topic provided. Use a short intro, headed sections, tables where useful, and no decorative filler. Then call document.create with format 'md' and a descriptive filename, and return the file path.
