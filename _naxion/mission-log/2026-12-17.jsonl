@@ -23,3 +23,11 @@
 {"ts":"2026-12-17T06:04:33.069Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
 {"ts":"2026-12-17T06:04:33.082Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
 {"ts":"2026-12-17T06:05:16.960Z","kind":"progress","text":"Step \"Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web\" succeeded (99182ms)","stepId":"0"}
+{"ts":"2026-12-17T06:05:42.283Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-17T06:05:42.297Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-12-17T06:06:07.415Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (94334ms)","stepId":"1"}
+{"ts":"2026-12-17T06:06:07.417Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Run world-ai-news, africa-ai-news, africa-tech-alerts, africa-intelligence-brief…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-17T06:07:37.443Z","kind":"blocker","text":"Step \"Asking a peer to review the draft\" failed: peer.review wall-time cap (90s) exceeded — kept the existing draft","stepId":"3"}
+{"ts":"2026-12-17T06:07:42.330Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (120034ms)","stepId":"1"}
+{"ts":"2026-12-17T06:07:42.334Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Run unified daily operations pipeline: fetch Africa AI news, World AI news, Afri…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-17T06:08:51.651Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (69301ms)","stepId":"3"}
