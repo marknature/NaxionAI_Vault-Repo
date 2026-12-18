@@ -7138,3 +7138,6 @@
 {"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":921,"ts":"2026-12-18T17:29:35.218Z"}
 {"id":"openrouter","ok":true,"detail":"OpenRouter ok — ","latencyMs":927,"ts":"2026-12-18T17:29:35.222Z"}
 {"id":"supabase","ok":true,"detail":"Supabase reachable (HTTP 200)","latencyMs":1722,"ts":"2026-12-18T17:29:36.020Z"}
+{"id":"supabase","ok":false,"detail":"The operation was aborted due to timeout","latencyMs":14722,"ts":"2026-12-18T20:20:17.610Z"}
+{"id":"openrouter","ok":false,"detail":"This operation was aborted","latencyMs":15280,"ts":"2026-12-18T20:20:18.161Z"}
+{"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":15379,"ts":"2026-12-18T20:20:18.264Z"}
