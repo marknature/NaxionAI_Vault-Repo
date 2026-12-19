@@ -13101,6 +13101,34 @@
       "updatedAt": "2026-12-18T16:29:53.081Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "6b7586e4-af70-457a-9193-1f302e7c84b6",
+      "role": "scheduler",
+      "title": "Events & Competition Scan — daily",
+      "detail": "Events & Competition Scan — daily",
+      "status": "blocked",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "3b350566-2197-4874-8264-63987f9b8ebc",
+      "createdAt": "2026-12-19T05:30:02.675Z",
+      "updatedAt": "2026-12-19T05:34:45.621Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "e41693b1-ef0b-44c9-a39a-79a0024246df",
+      "role": "scheduler",
+      "title": "Daily briefing",
+      "detail": "Daily briefing",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "f93d9916-b0fe-4927-8394-28f9747c72ac",
+      "createdAt": "2026-12-19T05:50:44.380Z",
+      "updatedAt": "2026-12-19T05:58:41.355Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
