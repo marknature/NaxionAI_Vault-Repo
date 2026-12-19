@@ -13199,6 +13199,20 @@
       "updatedAt": "2026-12-19T10:33:46.736Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "2850e985-0b42-46ee-a94b-76c2f7cd9e13",
+      "role": "scheduler",
+      "title": "Evening AI recap — daily",
+      "detail": "Evening AI recap — daily",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "5af4fb89-551d-438a-810e-ecca2e39c000",
+      "createdAt": "2026-12-19T16:00:04.629Z",
+      "updatedAt": "2026-12-19T16:00:38.371Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
