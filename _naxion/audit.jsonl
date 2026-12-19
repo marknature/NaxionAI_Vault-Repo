@@ -35348,3 +35348,5 @@
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mxu5tiib-30","ts":"2026-12-19T08:33:07.571Z"}
 {"level":"error","actor":"naxie","action":"job.operations:weekend-digest","target":"weekend-digest","detail":"Weekend AI digest","jobId":"8499858b-84aa-4824-85e1-549844f3eacd","result":"failure","id":"mxu5torj-31","ts":"2026-12-19T08:33:15.679Z"}
 {"level":"warn","actor":"scheduler","action":"org_task.blocked","target":"Weekend AI digest","detail":"","jobId":"8499858b-84aa-4824-85e1-549844f3eacd","result":"failure","id":"mxu5torr-32","ts":"2026-12-19T08:33:15.687Z"}
+{"level":"error","actor":"naxie","action":"job.operations:world-ai-news","target":"world-ai-news","detail":"World AI news — BREAKING","jobId":"ef579429-978e-47dc-a083-2435cf1781ec","result":"failure","id":"mxu5ttnj-33","ts":"2026-12-19T08:33:22.015Z"}
+{"level":"warn","actor":"scheduler","action":"org_task.blocked","target":"World AI news — BREAKING","detail":"","jobId":"ef579429-978e-47dc-a083-2435cf1781ec","result":"failure","id":"mxu5ttny-34","ts":"2026-12-19T08:33:22.030Z"}
