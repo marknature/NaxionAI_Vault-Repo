@@ -13129,6 +13129,20 @@
       "updatedAt": "2026-12-19T05:58:41.355Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "60654f86-4e1c-404a-905f-960b26ad9b88",
+      "role": "scheduler",
+      "title": "Africa AI news — BREAKING",
+      "detail": "Africa AI news — BREAKING",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "6bd379a0-b945-4513-bb49-61665e719f35",
+      "createdAt": "2026-12-19T06:00:53.896Z",
+      "updatedAt": "2026-12-19T06:03:22.129Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
