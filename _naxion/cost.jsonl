@@ -5097,3 +5097,4 @@
 {"jobId":"persona-schedule-c8501471","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"extraction","inputTokens":1791,"outputTokens":402,"costUsd":0.00050985,"ts":"2026-12-20T10:00:49.652Z"}
 {"jobId":"3d1cf841-0400-467d-8c24-b8f8a12178e9","model":"qwen2.5:3b","backend":"ollama","profile":"none","inputTokens":1266,"outputTokens":321,"costUsd":0,"ts":"2026-12-20T10:44:47.207Z"}
 {"jobId":"3d1cf841-0400-467d-8c24-b8f8a12178e9","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"none","inputTokens":1739,"outputTokens":695,"costUsd":0.0006778499999999999,"ts":"2026-12-20T10:44:48.932Z"}
+{"jobId":"adhoc","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"balanced","inputTokens":343,"outputTokens":100,"costUsd":0.00011145,"ts":"2026-12-20T11:58:01.694Z"}
