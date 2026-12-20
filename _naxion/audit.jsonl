@@ -35486,3 +35486,8 @@
 {"level":"info","actor":"web","action":"page.view","target":"/my-work","detail":"/my-work","result":"success","id":"mxvvyp8l-37","ts":"2026-12-20T13:32:45.765Z"}
 {"level":"info","actor":"web","action":"page.view","target":"/my-work","detail":"/my-work","result":"success","id":"mxvvyp8t-38","ts":"2026-12-20T13:32:45.773Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mxvyxuwf-39","ts":"2026-12-20T14:56:05.295Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mxvyxyrn-40","ts":"2026-12-20T14:56:10.307Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mxw2qcss-41","ts":"2026-12-20T16:42:13.708Z"}
+{"level":"info","actor":"scheduler","action":"org_task.created","target":"Evening AI recap — daily","detail":"Evening AI recap — daily","jobId":"7ba89016-8209-4a72-b2cf-d5176c1030b0","result":"success","id":"mxw2qd2p-42","ts":"2026-12-20T16:42:14.065Z"}
+{"level":"info","actor":"scheduler","action":"org_task.active","target":"Evening AI recap — daily","detail":"","jobId":"7ba89016-8209-4a72-b2cf-d5176c1030b0","result":"pending","id":"mxw2qd3o-43","ts":"2026-12-20T16:42:14.100Z"}
+{"level":"info","actor":"system:scheduler","action":"work_item.runbook_created","target":"RUN-75","detail":"sched-recap-1800","jobId":"7ba89016-8209-4a72-b2cf-d5176c1030b0","result":"success","id":"mxw2qdiv-44","ts":"2026-12-20T16:42:14.647Z"}
