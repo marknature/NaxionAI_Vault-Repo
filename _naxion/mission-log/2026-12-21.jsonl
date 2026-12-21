@@ -11,3 +11,9 @@
 {"ts":"2026-12-21T07:01:07.123Z","kind":"progress","text":"Step \"Researching \"Plan content calendar slots for personal + Variety & Co accounts for the week; k…\" — vault + web\" succeeded (27009ms)","stepId":"0"}
 {"ts":"2026-12-21T07:01:07.126Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"Plan content calendar slots for personal + Variety & Co accounts for the week; k…\" — vault + web, Quality-checking the draft, Security-scanning the note"}
 {"ts":"2026-12-21T07:01:07.147Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (1ms)","stepId":"2"}
+{"ts":"2026-12-21T07:01:11.468Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (5439ms)","stepId":"1"}
+{"ts":"2026-12-21T07:01:11.475Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Weekly trend brief across brands and industry; name disagreements between perspe…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-21T07:01:27.549Z","kind":"progress","text":"Step \"Quality-checking the draft\" succeeded (20403ms)","stepId":"1"}
+{"ts":"2026-12-21T07:01:27.551Z","kind":"progress","text":"Starting plan: 4 steps — Researching \"Plan content calendar slots for personal + Variety & Co accounts for the week; k…\" — vault + web, Quality-checking the draft, Security-scanning the note, Asking a peer to review the draft"}
+{"ts":"2026-12-21T07:01:37.144Z","kind":"progress","text":"Step \"Asking a peer to review the draft\" succeeded (9577ms)","stepId":"3"}
+{"ts":"2026-12-21T07:02:41.525Z","kind":"blocker","text":"Step \"Asking a peer to review the draft\" failed: peer.review wall-time cap (90s) exceeded — kept the existing draft","stepId":"3"}
