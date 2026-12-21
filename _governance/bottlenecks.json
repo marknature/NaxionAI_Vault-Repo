@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:13:19.656Z",
+  "updatedAt": "2026-12-20T18:18:54.852Z",
   "entries": {
     "reflection:daily": {
       "template": "reflection:daily",
@@ -13,43 +13,43 @@
     },
     "innovation-scan": {
       "template": "innovation-scan",
-      "totalRuns": 253,
+      "totalRuns": 254,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 265.4,
+      "avgDurationSec": 153.7,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-17"
+      "lastSeen": "2026-12-19"
     },
     "todo-brief": {
       "template": "todo-brief",
-      "totalRuns": 95,
+      "totalRuns": 96,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 2.1,
+      "avgDurationSec": 2.7,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-17"
+      "lastSeen": "2026-12-19"
     },
     "weekly-rollup": {
       "template": "weekly-rollup",
-      "totalRuns": 16,
+      "totalRuns": 17,
       "totalFailed": 0,
       "failureRate": 0,
       "avgDurationSec": 0,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-19"
     },
     "system-audit": {
       "template": "system-audit",
-      "totalRuns": 110,
+      "totalRuns": 111,
       "totalFailed": 0,
       "failureRate": 0,
-      "avgDurationSec": 68.5,
+      "avgDurationSec": 93.5,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-17"
+      "lastSeen": "2026-12-19"
     },
     "africa-ai-news": {
       "template": "africa-ai-news",
@@ -86,13 +86,13 @@
     },
     "weekly-improvement": {
       "template": "weekly-improvement",
-      "totalRuns": 18,
+      "totalRuns": 19,
       "totalFailed": 0,
       "failureRate": 0,
       "avgDurationSec": 0,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-19"
     },
     "general-task": {
       "template": "general-task",
@@ -118,23 +118,23 @@
     },
     "deadline-reminders": {
       "template": "deadline-reminders",
-      "totalRuns": 70,
+      "totalRuns": 71,
       "totalFailed": 0,
       "failureRate": 0,
       "avgDurationSec": 0.1,
       "topError": "",
       "remedy": "prior runs of this type failed ~0% of the time — add a quality.check/verification step and confirm the deliverable matches every part of the request before finishing.",
-      "lastSeen": "2026-12-15"
+      "lastSeen": "2026-12-19"
     },
     "evening-recap": {
       "template": "evening-recap",
-      "totalRuns": 68,
+      "totalRuns": 69,
       "totalFailed": 2,
       "failureRate": 0.03,
-      "avgDurationSec": 0.2,
+      "avgDurationSec": 3,
       "topError": "This operation was aborted",
       "remedy": "prior runs of this type TIMED OUT — split the work into parallel independent sub-agents rather than one long serial chain, prefer cached/cheaper paths (e.g. db schema cache), and avoid unnecessarily heavy steps.",
-      "lastSeen": "2026-12-17"
+      "lastSeen": "2026-12-19"
     },
     "weekend-digest": {
       "template": "weekend-digest",
@@ -148,13 +148,13 @@
     },
     "africa-tech-alerts": {
       "template": "africa-tech-alerts",
-      "totalRuns": 77,
+      "totalRuns": 78,
       "totalFailed": 3,
       "failureRate": 0.04,
-      "avgDurationSec": 117.1,
+      "avgDurationSec": 129,
       "topError": "Timed out after N min (watchdog)",
       "remedy": "prior runs of this type TIMED OUT — split the work into parallel independent sub-agents rather than one long serial chain, prefer cached/cheaper paths (e.g. db schema cache), and avoid unnecessarily heavy steps.",
-      "lastSeen": "2026-12-15"
+      "lastSeen": "2026-12-19"
     },
     "board:md-weekly": {
       "template": "board:md-weekly",
