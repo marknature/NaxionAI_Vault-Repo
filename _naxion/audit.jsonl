@@ -35541,3 +35541,4 @@
 {"level":"info","actor":"naxie","action":"org_task.idle_report","target":"daemon","detail":"33 proposed, 15 backlog, 43 active, 2 blocked","result":"success","id":"mxwvwwm1-1","ts":"2026-12-21T06:19:08.185Z"}
 {"level":"info","actor":"naxie","action":"briefing.skipped","target":"daily-briefing","detail":"a daily-briefing Schedule already fired today","result":"success","id":"mxwvwwmb-2","ts":"2026-12-21T06:19:08.195Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mxwvwwnd-3","ts":"2026-12-21T06:19:08.233Z"}
+{"level":"info","actor":"naxie","action":"notify.attention","target":"Naxie — here's what's still outstanding","detail":"Nothing's moved in 405h. Outstanding: 33 proposed, 15 backlog, 43 active, 2 blocked.","result":"success","id":"mxwvx77s-4","ts":"2026-12-21T06:19:21.928Z"}
