@@ -13339,6 +13339,32 @@
       "updatedAt": "2026-12-21T07:09:28.751Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "26756fb1-a40c-4106-85e5-9ae29cf7349b",
+      "role": "admin",
+      "title": "Innovation Scan: Model reliability — model-reliability:openai/gpt-oss-120b",
+      "detail": "\"openai/gpt-oss-120b\" failed 36% of calls in the last 7d (16/44) — still failing as of 2026-12-21T08:00:24.505Z\n\nRemote provider: switch the tier using \"openai/gpt-oss-120b\" via system.admin's switch_model action, or check that provider's quota/rate limits. Prefer a free model (isFreeModelId) unless paid models are separately approved.\n\nEvidence: cost.jsonl 2026-12-14..now: model=\"openai/gpt-oss-120b\" backend=openrouter calls=44 failed=16 failureRate=0.36 lastFailureAt=2026-12-21T08:00:24.505Z lastError=OpenRouter 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01kz11pz4see9tbq6k35fvyfp1` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10367, please reduce your message size and try again. Need more tokens? Upgrade to Dev Ti",
+      "status": "backlog",
+      "priority": "high",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-21T09:11:27.976Z",
+      "updatedAt": "2026-12-21T09:11:27.976Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "5d0131c4-5b33-48ab-9e1a-f5a3d0078c48",
+      "role": "admin",
+      "title": "Innovation Scan: Model reliability — model-reliability:llama3.1:8b-instruct-q4_K_M",
+      "detail": "\"llama3.1:8b-instruct-q4_K_M\" failed 30% of calls in the last 7d (3/10) — still failing as of 2026-12-21T06:13:16.925Z\n\nLocal Ollama lane: \"llama3.1:8b-instruct-q4_K_M\" is unavailable or broken on this machine (last error: fetch failed). Check `ollama list` / `ollama pull llama3.1:8b-instruct-q4_K_M` and the runner's model id. switch_model will NOT fix this — it only re-points remote provider tiers.\n\nEvidence: cost.jsonl 2026-12-14..now: model=\"llama3.1:8b-instruct-q4_K_M\" backend=ollama calls=10 failed=3 failureRate=0.30 lastFailureAt=2026-12-21T06:13:16.925Z lastError=fetch failed",
+      "status": "backlog",
+      "priority": "high",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-21T09:11:27.983Z",
+      "updatedAt": "2026-12-21T09:11:27.983Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
