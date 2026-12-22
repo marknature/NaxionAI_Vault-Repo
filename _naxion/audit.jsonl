@@ -35710,3 +35710,5 @@
 {"level":"info","actor":"naxie","action":"naxie.chat_checkin","target":"daemon","detail":"1005h idle","result":"success","id":"mxyp0fik-46","ts":"2026-12-22T12:41:27.692Z"}
 {"level":"info","actor":"naxie","action":"notify.attention","target":"Naxie — checking in","detail":"Hi Nature, I hope you’re doing well—just checking in after a little while. Let me know if there’s anything you’d like to chat about or any updates you’d like from the team!","result":"success","id":"mxyp0gmn-47","ts":"2026-12-22T12:41:29.135Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mxysaxvg-48","ts":"2026-12-22T14:13:36.892Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mxysb21b-49","ts":"2026-12-22T14:13:42.287Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mxyug3no-50","ts":"2026-12-22T15:13:36.900Z"}
