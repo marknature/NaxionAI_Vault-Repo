@@ -1,2 +1,8 @@
 {"ts":"2026-12-22T06:36:07.385Z","kind":"progress","text":"Starting plan: 0 steps —"}
 {"ts":"2026-12-22T06:36:43.393Z","kind":"progress","text":"Starting plan: 0 steps —"}
+{"ts":"2026-12-22T07:00:06.161Z","kind":"progress","text":"Starting plan: 1 step — vault.search"}
+{"ts":"2026-12-22T07:00:06.796Z","kind":"progress","text":"Step \"vault.search\" succeeded (172ms)","stepId":"0"}
+{"ts":"2026-12-22T07:00:14.762Z","kind":"progress","text":"Starting plan: 1 step — Researching \"search intent\" — vault + web"}
+{"ts":"2026-12-22T07:01:50.932Z","kind":"progress","text":"Step \"Researching \"search intent\" — vault + web\" succeeded (96132ms)","stepId":"0"}
+{"ts":"2026-12-22T07:01:50.978Z","kind":"progress","text":"Starting plan: 3 steps — Researching \"search intent\" — vault + web, Quality-checking the draft, Security-scanning the note"}
+{"ts":"2026-12-22T07:01:51.016Z","kind":"progress","text":"Step \"Security-scanning the note\" succeeded (8ms)","stepId":"2"}
