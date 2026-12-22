@@ -35661,3 +35661,5 @@
 {"level":"info","actor":"naxie","action":"notify.attention","target":"Naxie — morning briefing ready","detail":"I couldn't get anywhere on this — nothing executed. Could you rephrase what you'd like me to do?","result":"success","id":"mxycaawq-66","ts":"2026-12-22T06:45:13.274Z"}
 {"level":"info","actor":"naxie","action":"briefing.skipped","target":"daily-briefing","detail":"a daily-briefing Schedule already fired today","result":"success","id":"mxycdq9m-1","ts":"2026-12-22T06:47:53.146Z"}
 {"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mxycdqbk-2","ts":"2026-12-22T06:47:53.216Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mxyceqsf-3","ts":"2026-12-22T06:48:40.479Z"}
+{"level":"info","actor":"naxie","action":"briefing.skipped","target":"daily-briefing","detail":"a daily-briefing Schedule already fired today","result":"success","id":"mxycg393-1","ts":"2026-12-22T06:49:43.287Z"}
