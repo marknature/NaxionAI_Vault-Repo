@@ -35727,3 +35727,6 @@
 {"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mxyyjw5m-12","ts":"2026-12-22T17:08:32.266Z"}
 {"level":"info","actor":"naxie","action":"job.operations:evening-recap","target":"evening-recap","detail":"Evening AI recap — daily","jobId":"2773f142-3d26-49bd-adbc-d36952758a2b","result":"success","id":"mxyykru9-13","ts":"2026-12-22T17:09:13.329Z"}
 {"level":"info","actor":"scheduler","action":"org_task.done","target":"Evening AI recap — daily","detail":"","jobId":"2773f142-3d26-49bd-adbc-d36952758a2b","result":"success","id":"mxyykrun-14","ts":"2026-12-22T17:09:13.343Z"}
+{"level":"info","actor":"system:job-sync","action":"work_item.resolved_from_job","target":"RUN-86","detail":"2773f142-3d26-49bd-adbc-d36952758a2b","jobId":"2773f142-3d26-49bd-adbc-d36952758a2b","result":"success","id":"mxyyp5fz-15","ts":"2026-12-22T17:12:37.583Z"}
+{"level":"info","actor":"security-posture","action":"security.posture_run","target":"posture","detail":"clean: no findings","result":"success","id":"mxz0nx9q-16","ts":"2026-12-22T18:07:39.566Z"}
+{"level":"warn","actor":"scheduler","action":"extension.healthCheck","target":"fail:0 alert:1","detail":"core fails:  | alerts: supabase","result":"failure","id":"mxz0o05n-17","ts":"2026-12-22T18:07:43.307Z"}
