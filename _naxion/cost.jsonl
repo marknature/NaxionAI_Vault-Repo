@@ -5223,3 +5223,4 @@
 {"jobId":"persona-schedule-f2ce773e","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"extraction","inputTokens":1784,"outputTokens":424,"costUsd":0.0005219999999999999,"ts":"2026-12-23T10:01:43.946Z"}
 {"jobId":"c2b01582-2e92-49c2-a5f2-40491bcf9262","model":"qwen2.5:3b","backend":"ollama","profile":"none","inputTokens":1192,"outputTokens":306,"costUsd":0,"ts":"2026-12-23T11:09:02.951Z"}
 {"jobId":"c2b01582-2e92-49c2-a5f2-40491bcf9262","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"none","inputTokens":1899,"outputTokens":670,"costUsd":0.0006868499999999999,"ts":"2026-12-23T11:09:04.905Z"}
+{"jobId":"adhoc","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"balanced","inputTokens":344,"outputTokens":191,"costUsd":0.00016619999999999997,"ts":"2026-12-23T12:41:36.485Z"}
