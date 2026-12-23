@@ -13491,6 +13491,20 @@
       "updatedAt": "2026-12-22T17:09:13.330Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "0ba41aef-2a53-4e54-aee4-1f69d0ba4065",
+      "role": "scheduler",
+      "title": "Event deadline reminders",
+      "detail": "Event deadline reminders",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "7b217c9d-46fd-426b-952d-ca3ae4396f3a",
+      "createdAt": "2026-12-23T10:00:19.362Z",
+      "updatedAt": "2026-12-23T10:00:19.429Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
