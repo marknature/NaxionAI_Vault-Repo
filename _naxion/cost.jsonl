@@ -5232,3 +5232,10 @@
 {"jobId":"b5aa60e0-2f5a-4db2-b594-28108eedb985","model":"qwen2.5:3b","backend":"ollama","profile":"none","inputTokens":1221,"outputTokens":11,"costUsd":0,"ts":"2026-12-27T07:05:00.102Z"}
 {"jobId":"b5aa60e0-2f5a-4db2-b594-28108eedb985","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"none","inputTokens":713,"outputTokens":843,"costUsd":0.0006127499999999999,"ts":"2026-12-27T07:05:01.809Z"}
 {"jobId":"adhoc","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"synthesis","inputTokens":5023,"outputTokens":2611,"costUsd":0.0023200499999999997,"ts":"2026-12-27T08:05:08.335Z"}
+{"jobId":"adhoc","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"synthesis","inputTokens":0,"outputTokens":0,"costUsd":0,"ts":"2026-12-27T09:05:10.966Z","ok":false,"error":"OpenRouter: Tool choice is none, but model called a tool"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":835,"outputTokens":1058,"costUsd":0,"ts":"2026-12-27T09:05:33.128Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":887,"outputTokens":1576,"costUsd":0,"ts":"2026-12-27T09:05:54.654Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":988,"outputTokens":2095,"costUsd":0,"ts":"2026-12-27T09:06:13.154Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":549,"outputTokens":4096,"costUsd":0,"ts":"2026-12-27T09:07:52.763Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":603,"outputTokens":1227,"costUsd":0,"ts":"2026-12-27T09:08:12.843Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":1379,"outputTokens":3271,"costUsd":0,"ts":"2026-12-27T09:09:16.764Z"}
