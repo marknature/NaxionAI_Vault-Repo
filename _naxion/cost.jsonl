@@ -5239,3 +5239,4 @@
 {"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":549,"outputTokens":4096,"costUsd":0,"ts":"2026-12-27T09:07:52.763Z"}
 {"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":603,"outputTokens":1227,"costUsd":0,"ts":"2026-12-27T09:08:12.843Z"}
 {"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":1379,"outputTokens":3271,"costUsd":0,"ts":"2026-12-27T09:09:16.764Z"}
+{"jobId":"adhoc","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"planning","inputTokens":0,"outputTokens":0,"costUsd":0,"ts":"2026-12-27T09:50:06.539Z","ok":false,"error":"OpenRouter: Tool choice is none, but model called a tool"}
