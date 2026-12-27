@@ -7362,3 +7362,4 @@
 {"id":"supabase","ok":true,"detail":"Supabase reachable (HTTP 200)","latencyMs":1663,"ts":"2026-12-27T11:42:06.656Z"}
 {"id":"openrouter","ok":true,"detail":"OpenRouter ok — ","latencyMs":1109,"ts":"2026-12-27T13:09:29.022Z"}
 {"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":1136,"ts":"2026-12-27T13:09:29.054Z"}
+{"id":"supabase","ok":true,"detail":"Supabase reachable (HTTP 200)","latencyMs":2192,"ts":"2026-12-27T13:09:30.113Z"}
