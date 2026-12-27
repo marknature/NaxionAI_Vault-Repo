@@ -7357,3 +7357,6 @@
 {"id":"supabase","ok":false,"detail":"fetch failed","latencyMs":2134,"ts":"2026-12-27T10:42:07.129Z"}
 {"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":2645,"ts":"2026-12-27T10:42:07.636Z"}
 {"id":"openrouter","ok":false,"detail":"fetch failed","latencyMs":2652,"ts":"2026-12-27T10:42:07.640Z"}
+{"id":"openrouter","ok":true,"detail":"OpenRouter ok — ","latencyMs":1023,"ts":"2026-12-27T11:42:06.013Z"}
+{"id":"ollama","ok":true,"detail":"Ollama ok — ","latencyMs":1024,"ts":"2026-12-27T11:42:06.015Z"}
+{"id":"supabase","ok":true,"detail":"Supabase reachable (HTTP 200)","latencyMs":1663,"ts":"2026-12-27T11:42:06.656Z"}
