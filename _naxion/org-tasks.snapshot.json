@@ -13547,6 +13547,308 @@
       "updatedAt": "2026-12-27T07:05:02.067Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "6f85b593-0495-43ac-9aa9-6b27b174abf5",
+      "role": "improver",
+      "title": "Add deterministic IFEval checks to insights:general‑task pipeline",
+      "detail": "Prompt‑alignment for insights:general‑task is the weakest signal (goodness 0.58 over 42 runs). Deterministic rule checks have been identified as a cheap way to catch mis‑alignments.\n\nHow we'll implement it:\n1. Install the IFEval npm package in the environment\n2. Modify the insights:general‑task template to invoke IFEval after generation\n3. If IFEval fails, automatically retry with a stricter prompt or flag for review",
+      "status": "waiting-on-approval",
+      "priority": "low",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-27T08:05:08.355Z",
+      "updatedAt": "2026-12-27T08:05:08.359Z",
+      "createdBy": "daemon",
+      "progressPct": 0,
+      "pendingApproval": {
+        "actionDescription": "Draft a code change for review: Add deterministic IFEval checks to insights:general‑task pipeline (the diff comes back as its own approval)",
+        "kind": "improvement",
+        "improvement": {
+          "kind": "code",
+          "title": "Add deterministic IFEval checks to insights:general‑task pipeline",
+          "why": "Prompt‑alignment for insights:general‑task is the weakest signal (goodness 0.58 over 42 runs). Deterministic rule checks have been identified as a cheap way to catch mis‑alignments.",
+          "implementation": [
+            "Install the IFEval npm package in the environment",
+            "Modify the insights:general‑task template to invoke IFEval after generation",
+            "If IFEval fails, automatically retry with a stricter prompt or flag for review"
+          ],
+          "effort": "M",
+          "payload": {
+            "files": [
+              "templates/insights_general_task.mjs",
+              "package.json"
+            ]
+          },
+          "reviewDate": "2026-12-27"
+        },
+        "requestedAt": "2026-12-27T08:05:08.358Z"
+      }
+    },
+    {
+      "id": "84d2f029-b2e7-4b8b-9c0e-cc3722300fe0",
+      "role": "improver",
+      "title": "Split innovation‑scan into two staggered runs",
+      "detail": "Innovation‑scan took 760 s in a single run, a bottleneck noted in daily reflections.\n\nHow we'll implement it:\n1. Create two new schedules using the existing \"innovation-scan\" template with focus \"morning\" and \"evening\"\n2. Set morning run at 06:30 and evening run at 18:30\n3. Adjust downstream consumers to merge results from both runs",
+      "status": "waiting-on-approval",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-27T08:05:08.362Z",
+      "updatedAt": "2026-12-27T08:05:08.366Z",
+      "createdBy": "daemon",
+      "progressPct": 0,
+      "pendingApproval": {
+        "actionDescription": "Add a new schedule: Split innovation‑scan into two staggered runs",
+        "kind": "improvement",
+        "improvement": {
+          "kind": "schedule",
+          "title": "Split innovation‑scan into two staggered runs",
+          "why": "Innovation‑scan took 760 s in a single run, a bottleneck noted in daily reflections.",
+          "implementation": [
+            "Create two new schedules using the existing \"innovation-scan\" template with focus \"morning\" and \"evening\"",
+            "Set morning run at 06:30 and evening run at 18:30",
+            "Adjust downstream consumers to merge results from both runs"
+          ],
+          "effort": "S",
+          "payload": {
+            "name": "Innovation Scan – Morning",
+            "templateId": "innovation-scan",
+            "inputs": {
+              "focus": "morning"
+            },
+            "cadence": {
+              "daysOfWeek": [],
+              "hour": 6,
+              "minute": 30
+            }
+          },
+          "reviewDate": "2026-12-27"
+        },
+        "requestedAt": "2026-12-27T08:05:08.366Z"
+      }
+    },
+    {
+      "id": "25263398-5893-4d39-b059-c3766206c0d0",
+      "role": "improver",
+      "title": "Daily employee monitor for long pipeline jobs",
+      "detail": "Reflections repeatedly note no employee or peer delegation monitoring for >200 s pipeline steps.\n\nHow we'll implement it:\n1. Add a schedule that creates a task \"Monitor pipeline runs >200 s and log to Slack\"\n2. Assign the rotating employee ID via a placeholder variable\n3. Run at 08:30 daily before peak workload",
+      "status": "waiting-on-approval",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-27T08:05:08.369Z",
+      "updatedAt": "2026-12-27T08:05:08.372Z",
+      "createdBy": "daemon",
+      "progressPct": 0,
+      "pendingApproval": {
+        "actionDescription": "Add a new schedule: Daily employee monitor for long pipeline jobs",
+        "kind": "improvement",
+        "improvement": {
+          "kind": "schedule",
+          "title": "Daily employee monitor for long pipeline jobs",
+          "why": "Reflections repeatedly note no employee or peer delegation monitoring for >200 s pipeline steps.",
+          "implementation": [
+            "Add a schedule that creates a task \"Monitor pipeline runs >200 s and log to Slack\"",
+            "Assign the rotating employee ID via a placeholder variable",
+            "Run at 08:30 daily before peak workload"
+          ],
+          "effort": "S",
+          "payload": {
+            "name": "Pipeline Long‑Job Monitor",
+            "templateId": "general-task",
+            "inputs": {
+              "task": "Check pipeline runs >200 s, summarize, and post to #ops",
+              "save_as_template": false
+            },
+            "cadence": {
+              "daysOfWeek": [],
+              "hour": 8,
+              "minute": 30
+            }
+          },
+          "reviewDate": "2026-12-27"
+        },
+        "requestedAt": "2026-12-27T08:05:08.372Z"
+      }
+    },
+    {
+      "id": "47244501-5fc0-428c-9d50-d03fa6ab86b7",
+      "role": "improver",
+      "title": "Fix deadline‑reminders template to perform I/O",
+      "detail": "The task reported an average duration of 0 s, indicating it is skipping its intended work.\n\nHow we'll implement it:\n1. Review the deadline‑reminders template for missing API calls or file writes\n2. Add explicit fetch of upcoming events from the calendar source\n3. Log the number of reminders sent and ensure the task takes >0 s",
+      "status": "waiting-on-approval",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-27T08:05:08.375Z",
+      "updatedAt": "2026-12-27T08:05:08.378Z",
+      "createdBy": "daemon",
+      "progressPct": 0,
+      "pendingApproval": {
+        "actionDescription": "Draft a code change for review: Fix deadline‑reminders template to perform I/O (the diff comes back as its own approval)",
+        "kind": "improvement",
+        "improvement": {
+          "kind": "code",
+          "title": "Fix deadline‑reminders template to perform I/O",
+          "why": "The task reported an average duration of 0 s, indicating it is skipping its intended work.",
+          "implementation": [
+            "Review the deadline‑reminders template for missing API calls or file writes",
+            "Add explicit fetch of upcoming events from the calendar source",
+            "Log the number of reminders sent and ensure the task takes >0 s"
+          ],
+          "effort": "S",
+          "payload": {
+            "files": [
+              "templates/deadline-reminders.mjs"
+            ]
+          },
+          "reviewDate": "2026-12-27"
+        },
+        "requestedAt": "2026-12-27T08:05:08.378Z"
+      }
+    },
+    {
+      "id": "eec974c4-b407-421f-bc35-d4e23def9930",
+      "role": "improver",
+      "title": "MCP server watchdog to auto‑restart failing services",
+      "detail": "Multiple MCP servers (PostgreSQL, DuckDB, SQLite, VS Code, Slack, MS365, Google Workspace) show lastError \"exited (code 1)\", reducing system capability.\n\nHow we'll implement it:\n1. Create a Node.js watchdog script that pings each registered MCP server every 5 min\n2. If a server reports an error or is not listening, invoke its start command\n3. Log restarts to the operations channel",
+      "status": "waiting-on-approval",
+      "priority": "low",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-27T08:05:08.383Z",
+      "updatedAt": "2026-12-27T08:05:08.386Z",
+      "createdBy": "daemon",
+      "progressPct": 0,
+      "pendingApproval": {
+        "actionDescription": "Draft a code change for review: MCP server watchdog to auto‑restart failing services (the diff comes back as its own approval)",
+        "kind": "improvement",
+        "improvement": {
+          "kind": "code",
+          "title": "MCP server watchdog to auto‑restart failing services",
+          "why": "Multiple MCP servers (PostgreSQL, DuckDB, SQLite, VS Code, Slack, MS365, Google Workspace) show lastError \"exited (code 1)\", reducing system capability.",
+          "implementation": [
+            "Create a Node.js watchdog script that pings each registered MCP server every 5 min",
+            "If a server reports an error or is not listening, invoke its start command",
+            "Log restarts to the operations channel"
+          ],
+          "effort": "M",
+          "payload": {
+            "files": [
+              "scripts/mcp-watchdog.js"
+            ]
+          },
+          "reviewDate": "2026-12-27"
+        },
+        "requestedAt": "2026-12-27T08:05:08.386Z"
+      }
+    },
+    {
+      "id": "da652988-e5ed-406b-8cf5-bdcfea23b60b",
+      "role": "improver",
+      "title": "Prompt‑alignment‑checker skill for insights:general‑task",
+      "detail": "Beyond deterministic checks, a reusable skill lets any flow verify that generated output respects required format and facts, directly addressing the 0.58 alignment score.\n\nHow we'll implement it:\n1. Implement a skill that receives generated text and a JSON schema of required elements\n2. Use IFEval internally; return a boolean pass/fail and a confidence score\n3. Integrate the skill into the insights:general‑task dispatch pipeline",
+      "status": "waiting-on-approval",
+      "priority": "low",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-27T08:05:08.389Z",
+      "updatedAt": "2026-12-27T08:05:08.392Z",
+      "createdBy": "daemon",
+      "progressPct": 0,
+      "pendingApproval": {
+        "actionDescription": "Track a skill/playbook to write: Prompt‑alignment‑checker skill for insights:general‑task",
+        "kind": "improvement",
+        "improvement": {
+          "kind": "skill",
+          "title": "Prompt‑alignment‑checker skill for insights:general‑task",
+          "why": "Beyond deterministic checks, a reusable skill lets any flow verify that generated output respects required format and facts, directly addressing the 0.58 alignment score.",
+          "implementation": [
+            "Implement a skill that receives generated text and a JSON schema of required elements",
+            "Use IFEval internally; return a boolean pass/fail and a confidence score",
+            "Integrate the skill into the insights:general‑task dispatch pipeline"
+          ],
+          "effort": "M",
+          "payload": {
+            "files": [
+              "skills/prompt-alignment-checker.js"
+            ]
+          },
+          "reviewDate": "2026-12-27"
+        },
+        "requestedAt": "2026-12-27T08:05:08.392Z"
+      }
+    },
+    {
+      "id": "b831e90c-e0b3-4864-82d1-2d42750166cb",
+      "role": "improver",
+      "title": "Weekly re‑index of the knowledge vault",
+      "detail": "Retrieval health shows zero queries; a fresh index will improve future factuality checks and reduce missed‑term risk.\n\nHow we'll implement it:\n1. Schedule a weekly \"reindex\" action on the vault corpus\n2. Run after the weekend digest at 10:00 on Sundays",
+      "status": "waiting-on-approval",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-27T08:05:08.394Z",
+      "updatedAt": "2026-12-27T08:05:08.397Z",
+      "createdBy": "daemon",
+      "progressPct": 0,
+      "pendingApproval": {
+        "actionDescription": "Improve retrieval: Weekly re‑index of the knowledge vault",
+        "kind": "improvement",
+        "improvement": {
+          "kind": "retrieval",
+          "title": "Weekly re‑index of the knowledge vault",
+          "why": "Retrieval health shows zero queries; a fresh index will improve future factuality checks and reduce missed‑term risk.",
+          "implementation": [
+            "Schedule a weekly \"reindex\" action on the vault corpus",
+            "Run after the weekend digest at 10:00 on Sundays"
+          ],
+          "effort": "S",
+          "payload": {
+            "action": "reindex",
+            "topics": [
+              "knowledge-vault"
+            ]
+          },
+          "reviewDate": "2026-12-27"
+        },
+        "requestedAt": "2026-12-27T08:05:08.397Z"
+      }
+    },
+    {
+      "id": "d970eee1-dd3c-4aa3-903a-07d24fbf91a4",
+      "role": "improver",
+      "title": "Daily search‑brain warm‑up query",
+      "detail": "Retrieval subsystem currently has no activity; a low‑cost daily query keeps the semantic index hot and surfaces missing terms early.\n\nHow we'll implement it:\n1. Create a schedule using the \"search-brain\" template with a generic query like \"latest AI factuality sources\"\n2. Run at 06:00 each day and discard results (purpose is to warm the index)",
+      "status": "waiting-on-approval",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-27T08:05:08.401Z",
+      "updatedAt": "2026-12-27T08:05:08.405Z",
+      "createdBy": "daemon",
+      "progressPct": 0,
+      "pendingApproval": {
+        "actionDescription": "Add a new schedule: Daily search‑brain warm‑up query",
+        "kind": "improvement",
+        "improvement": {
+          "kind": "schedule",
+          "title": "Daily search‑brain warm‑up query",
+          "why": "Retrieval subsystem currently has no activity; a low‑cost daily query keeps the semantic index hot and surfaces missing terms early.",
+          "implementation": [
+            "Create a schedule using the \"search-brain\" template with a generic query like \"latest AI factuality sources\"",
+            "Run at 06:00 each day and discard results (purpose is to warm the index)"
+          ],
+          "effort": "S",
+          "payload": {
+            "name": "Retrieval Warm‑up",
+            "templateId": "search-brain",
+            "inputs": {
+              "query": "latest AI factuality sources"
+            },
+            "cadence": {
+              "daysOfWeek": [],
+              "hour": 6,
+              "minute": 0
+            }
+          },
+          "reviewDate": "2026-12-27"
+        },
+        "requestedAt": "2026-12-27T08:05:08.405Z"
+      }
     }
   ]
 }
