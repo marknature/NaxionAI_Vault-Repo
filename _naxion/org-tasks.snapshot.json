@@ -13631,78 +13631,26 @@
       "role": "improver",
       "title": "Daily employee monitor for long pipeline jobs",
       "detail": "Reflections repeatedly note no employee or peer delegation monitoring for >200 s pipeline steps.\n\nHow we'll implement it:\n1. Add a schedule that creates a task \"Monitor pipeline runs >200 s and log to Slack\"\n2. Assign the rotating employee ID via a placeholder variable\n3. Run at 08:30 daily before peak workload",
-      "status": "waiting-on-approval",
+      "status": "done",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-12-27T08:05:08.369Z",
-      "updatedAt": "2026-12-27T08:05:08.372Z",
+      "updatedAt": "2026-12-28T09:46:50.374Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Add a new schedule: Daily employee monitor for long pipeline jobs",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "schedule",
-          "title": "Daily employee monitor for long pipeline jobs",
-          "why": "Reflections repeatedly note no employee or peer delegation monitoring for >200 s pipeline steps.",
-          "implementation": [
-            "Add a schedule that creates a task \"Monitor pipeline runs >200 s and log to Slack\"",
-            "Assign the rotating employee ID via a placeholder variable",
-            "Run at 08:30 daily before peak workload"
-          ],
-          "effort": "S",
-          "payload": {
-            "name": "Pipeline Long‑Job Monitor",
-            "templateId": "general-task",
-            "inputs": {
-              "task": "Check pipeline runs >200 s, summarize, and post to #ops",
-              "save_as_template": false
-            },
-            "cadence": {
-              "daysOfWeek": [],
-              "hour": 8,
-              "minute": 30
-            }
-          },
-          "reviewDate": "2026-12-27"
-        },
-        "requestedAt": "2026-12-27T08:05:08.372Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "47244501-5fc0-428c-9d50-d03fa6ab86b7",
       "role": "improver",
       "title": "Fix deadline‑reminders template to perform I/O",
       "detail": "The task reported an average duration of 0 s, indicating it is skipping its intended work.\n\nHow we'll implement it:\n1. Review the deadline‑reminders template for missing API calls or file writes\n2. Add explicit fetch of upcoming events from the calendar source\n3. Log the number of reminders sent and ensure the task takes >0 s",
-      "status": "waiting-on-approval",
+      "status": "active",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-12-27T08:05:08.375Z",
-      "updatedAt": "2026-12-27T08:05:08.378Z",
+      "updatedAt": "2026-12-28T09:46:49.511Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Draft a code change for review: Fix deadline‑reminders template to perform I/O (the diff comes back as its own approval)",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "code",
-          "title": "Fix deadline‑reminders template to perform I/O",
-          "why": "The task reported an average duration of 0 s, indicating it is skipping its intended work.",
-          "implementation": [
-            "Review the deadline‑reminders template for missing API calls or file writes",
-            "Add explicit fetch of upcoming events from the calendar source",
-            "Log the number of reminders sent and ensure the task takes >0 s"
-          ],
-          "effort": "S",
-          "payload": {
-            "files": [
-              "templates/deadline-reminders.mjs"
-            ]
-          },
-          "reviewDate": "2026-12-27"
-        },
-        "requestedAt": "2026-12-27T08:05:08.378Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "eec974c4-b407-421f-bc35-d4e23def9930",
@@ -13779,35 +13727,13 @@
       "role": "improver",
       "title": "Weekly re‑index of the knowledge vault",
       "detail": "Retrieval health shows zero queries; a fresh index will improve future factuality checks and reduce missed‑term risk.\n\nHow we'll implement it:\n1. Schedule a weekly \"reindex\" action on the vault corpus\n2. Run after the weekend digest at 10:00 on Sundays",
-      "status": "waiting-on-approval",
+      "status": "done",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-12-27T08:05:08.394Z",
-      "updatedAt": "2026-12-27T08:05:08.397Z",
+      "updatedAt": "2026-12-28T09:46:46.902Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Improve retrieval: Weekly re‑index of the knowledge vault",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "retrieval",
-          "title": "Weekly re‑index of the knowledge vault",
-          "why": "Retrieval health shows zero queries; a fresh index will improve future factuality checks and reduce missed‑term risk.",
-          "implementation": [
-            "Schedule a weekly \"reindex\" action on the vault corpus",
-            "Run after the weekend digest at 10:00 on Sundays"
-          ],
-          "effort": "S",
-          "payload": {
-            "action": "reindex",
-            "topics": [
-              "knowledge-vault"
-            ]
-          },
-          "reviewDate": "2026-12-27"
-        },
-        "requestedAt": "2026-12-27T08:05:08.397Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "d970eee1-dd3c-4aa3-903a-07d24fbf91a4",
@@ -13888,6 +13814,20 @@
       "linkedTaskIds": [],
       "createdAt": "2026-12-28T09:05:21.477Z",
       "updatedAt": "2026-12-28T09:05:21.477Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "b1675690-52f5-4c2a-8c40-02c183c8c2a5",
+      "role": "scheduler",
+      "title": "Event deadline reminders",
+      "detail": "Event deadline reminders",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "3249be0a-4c52-43c0-953f-8776e1714135",
+      "createdAt": "2026-12-28T10:00:29.231Z",
+      "updatedAt": "2026-12-28T10:00:29.251Z",
       "createdBy": "daemon",
       "progressPct": 0
     }
