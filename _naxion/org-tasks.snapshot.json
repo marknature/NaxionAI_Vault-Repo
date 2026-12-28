@@ -13869,12 +13869,25 @@
       "role": "scheduler",
       "title": "World AI news — BREAKING",
       "detail": "World AI news — BREAKING",
-      "status": "active",
+      "status": "blocked",
       "priority": "normal",
       "linkedTaskIds": [],
       "jobId": "7f62ef20-c0b7-4925-baa9-1e412ec35891",
       "createdAt": "2026-12-28T08:28:45.039Z",
-      "updatedAt": "2026-12-28T08:28:45.058Z",
+      "updatedAt": "2026-12-28T09:01:27.868Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "b74454c0-1bd4-4fc5-9159-53830f6b8388",
+      "role": "admin",
+      "title": "Innovation Scan: Model reliability — model-reliability:openai/gpt-oss-120b",
+      "detail": "\"openai/gpt-oss-120b\" failed 39% of calls in the last 7d (29/75) — still failing as of 2026-12-27T11:00:05.014Z\n\nRemote provider: switch the tier using \"openai/gpt-oss-120b\" via system.admin's switch_model action, or check that provider's quota/rate limits. Prefer a free model (isFreeModelId) unless paid models are separately approved.\n\nEvidence: cost.jsonl 2026-12-21..now: model=\"openai/gpt-oss-120b\" backend=openrouter calls=75 failed=29 failureRate=0.39 lastFailureAt=2026-12-27T11:00:05.014Z lastError=OpenRouter 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01kz11pz4see9tbq6k35fvyfp1` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8524, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tie",
+      "status": "backlog",
+      "priority": "high",
+      "linkedTaskIds": [],
+      "createdAt": "2026-12-28T09:05:21.477Z",
+      "updatedAt": "2026-12-28T09:05:21.477Z",
       "createdBy": "daemon",
       "progressPct": 0
     }
