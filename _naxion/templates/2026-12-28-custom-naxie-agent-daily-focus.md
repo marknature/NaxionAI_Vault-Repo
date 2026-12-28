@@ -2,7 +2,7 @@
 type: template
 title: Daily focus (custom-naxie-agent-daily-focus)
 slug: custom-naxie-agent-daily-focus
-created: 2026-12-28T08:28:52.526Z
+created: 2026-12-28T08:31:25.695Z
 templateId: custom-naxie-agent-daily-focus
 role: Custom
 originTask: Look at the last 5 days of journal entries in _naxion/jobs/, any pending follow-ups in 0-Inbox/, and surface a short prioritised list of what I should focus on today. Include why each item matters.
