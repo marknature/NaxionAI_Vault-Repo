@@ -5263,3 +5263,5 @@
 {"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":531,"outputTokens":2487,"costUsd":0,"ts":"2026-12-28T09:03:44.589Z"}
 {"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":1582,"outputTokens":4096,"costUsd":0,"ts":"2026-12-28T09:05:04.792Z"}
 {"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":1636,"outputTokens":977,"costUsd":0,"ts":"2026-12-28T09:05:21.474Z"}
+{"jobId":"adhoc","model":"openai/gpt-oss-120b","backend":"openrouter","profile":"planning","inputTokens":0,"outputTokens":0,"costUsd":0,"ts":"2026-12-28T09:46:49.508Z","ok":false,"error":"OpenRouter: Tool choice is none, but model called a tool"}
+{"jobId":"persona-schedule-93342721","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":145,"outputTokens":2,"costUsd":0,"ts":"2026-12-28T10:00:33.103Z"}
