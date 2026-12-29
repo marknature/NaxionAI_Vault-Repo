@@ -5288,3 +5288,11 @@
 {"jobId":"persona-schedule-b625753f","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":139,"outputTokens":2,"costUsd":0,"ts":"2026-12-29T07:00:23.910Z"}
 {"jobId":"persona-schedule-48f3c8a6","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":149,"outputTokens":2,"costUsd":0,"ts":"2026-12-29T07:00:44.173Z"}
 {"jobId":"persona-schedule-b625753f","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":9428,"outputTokens":2589,"costUsd":0,"ts":"2026-12-29T07:01:38.317Z"}
+{"jobId":"7683dfb1-b855-4a6d-903d-2d57806a7121","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"none","inputTokens":1573,"outputTokens":4096,"costUsd":0,"ts":"2026-12-29T07:02:04.557Z"}
+{"jobId":"persona-schedule-b625753f","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"extraction","inputTokens":1482,"outputTokens":2086,"costUsd":0,"ts":"2026-12-29T07:02:15.946Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"extraction","inputTokens":659,"outputTokens":976,"costUsd":0,"ts":"2026-12-29T07:02:38.740Z"}
+{"jobId":"persona-schedule-b625753f","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":11837,"outputTokens":1203,"costUsd":0,"ts":"2026-12-29T07:03:20.456Z"}
+{"jobId":"persona-schedule-b625753f","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"extraction","inputTokens":1515,"outputTokens":1621,"costUsd":0,"ts":"2026-12-29T07:03:53.357Z"}
+{"jobId":"persona-schedule-b625753f","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"synthesis","inputTokens":11672,"outputTokens":4096,"costUsd":0,"ts":"2026-12-29T07:05:21.769Z"}
+{"jobId":"adhoc","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"extraction","inputTokens":447,"outputTokens":1035,"costUsd":0,"ts":"2026-12-29T07:05:39.192Z"}
+{"jobId":"7683dfb1-b855-4a6d-903d-2d57806a7121","model":"nvidia/nemotron-3.5-lightning:free","backend":"openrouter","profile":"none","inputTokens":2141,"outputTokens":4096,"costUsd":0,"ts":"2026-12-29T07:05:44.292Z"}
