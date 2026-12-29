@@ -13553,78 +13553,26 @@
       "role": "improver",
       "title": "Add deterministic IFEval checks to insights:general‑task pipeline",
       "detail": "Prompt‑alignment for insights:general‑task is the weakest signal (goodness 0.58 over 42 runs). Deterministic rule checks have been identified as a cheap way to catch mis‑alignments.\n\nHow we'll implement it:\n1. Install the IFEval npm package in the environment\n2. Modify the insights:general‑task template to invoke IFEval after generation\n3. If IFEval fails, automatically retry with a stricter prompt or flag for review",
-      "status": "waiting-on-approval",
+      "status": "blocked",
       "priority": "low",
       "linkedTaskIds": [],
       "createdAt": "2026-12-27T08:05:08.355Z",
-      "updatedAt": "2026-12-27T08:05:08.359Z",
+      "updatedAt": "2026-12-29T08:06:57.680Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Draft a code change for review: Add deterministic IFEval checks to insights:general‑task pipeline (the diff comes back as its own approval)",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "code",
-          "title": "Add deterministic IFEval checks to insights:general‑task pipeline",
-          "why": "Prompt‑alignment for insights:general‑task is the weakest signal (goodness 0.58 over 42 runs). Deterministic rule checks have been identified as a cheap way to catch mis‑alignments.",
-          "implementation": [
-            "Install the IFEval npm package in the environment",
-            "Modify the insights:general‑task template to invoke IFEval after generation",
-            "If IFEval fails, automatically retry with a stricter prompt or flag for review"
-          ],
-          "effort": "M",
-          "payload": {
-            "files": [
-              "templates/insights_general_task.mjs",
-              "package.json"
-            ]
-          },
-          "reviewDate": "2026-12-27"
-        },
-        "requestedAt": "2026-12-27T08:05:08.358Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "84d2f029-b2e7-4b8b-9c0e-cc3722300fe0",
       "role": "improver",
       "title": "Split innovation‑scan into two staggered runs",
       "detail": "Innovation‑scan took 760 s in a single run, a bottleneck noted in daily reflections.\n\nHow we'll implement it:\n1. Create two new schedules using the existing \"innovation-scan\" template with focus \"morning\" and \"evening\"\n2. Set morning run at 06:30 and evening run at 18:30\n3. Adjust downstream consumers to merge results from both runs",
-      "status": "waiting-on-approval",
+      "status": "blocked",
       "priority": "normal",
       "linkedTaskIds": [],
       "createdAt": "2026-12-27T08:05:08.362Z",
-      "updatedAt": "2026-12-27T08:05:08.366Z",
+      "updatedAt": "2026-12-29T08:06:57.667Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Add a new schedule: Split innovation‑scan into two staggered runs",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "schedule",
-          "title": "Split innovation‑scan into two staggered runs",
-          "why": "Innovation‑scan took 760 s in a single run, a bottleneck noted in daily reflections.",
-          "implementation": [
-            "Create two new schedules using the existing \"innovation-scan\" template with focus \"morning\" and \"evening\"",
-            "Set morning run at 06:30 and evening run at 18:30",
-            "Adjust downstream consumers to merge results from both runs"
-          ],
-          "effort": "S",
-          "payload": {
-            "name": "Innovation Scan – Morning",
-            "templateId": "innovation-scan",
-            "inputs": {
-              "focus": "morning"
-            },
-            "cadence": {
-              "daysOfWeek": [],
-              "hour": 6,
-              "minute": 30
-            }
-          },
-          "reviewDate": "2026-12-27"
-        },
-        "requestedAt": "2026-12-27T08:05:08.366Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "25263398-5893-4d39-b059-c3766206c0d0",
@@ -13657,70 +13605,26 @@
       "role": "improver",
       "title": "MCP server watchdog to auto‑restart failing services",
       "detail": "Multiple MCP servers (PostgreSQL, DuckDB, SQLite, VS Code, Slack, MS365, Google Workspace) show lastError \"exited (code 1)\", reducing system capability.\n\nHow we'll implement it:\n1. Create a Node.js watchdog script that pings each registered MCP server every 5 min\n2. If a server reports an error or is not listening, invoke its start command\n3. Log restarts to the operations channel",
-      "status": "waiting-on-approval",
+      "status": "blocked",
       "priority": "low",
       "linkedTaskIds": [],
       "createdAt": "2026-12-27T08:05:08.383Z",
-      "updatedAt": "2026-12-27T08:05:08.386Z",
+      "updatedAt": "2026-12-29T08:06:57.675Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Draft a code change for review: MCP server watchdog to auto‑restart failing services (the diff comes back as its own approval)",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "code",
-          "title": "MCP server watchdog to auto‑restart failing services",
-          "why": "Multiple MCP servers (PostgreSQL, DuckDB, SQLite, VS Code, Slack, MS365, Google Workspace) show lastError \"exited (code 1)\", reducing system capability.",
-          "implementation": [
-            "Create a Node.js watchdog script that pings each registered MCP server every 5 min",
-            "If a server reports an error or is not listening, invoke its start command",
-            "Log restarts to the operations channel"
-          ],
-          "effort": "M",
-          "payload": {
-            "files": [
-              "scripts/mcp-watchdog.js"
-            ]
-          },
-          "reviewDate": "2026-12-27"
-        },
-        "requestedAt": "2026-12-27T08:05:08.386Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "da652988-e5ed-406b-8cf5-bdcfea23b60b",
       "role": "improver",
       "title": "Prompt‑alignment‑checker skill for insights:general‑task",
       "detail": "Beyond deterministic checks, a reusable skill lets any flow verify that generated output respects required format and facts, directly addressing the 0.58 alignment score.\n\nHow we'll implement it:\n1. Implement a skill that receives generated text and a JSON schema of required elements\n2. Use IFEval internally; return a boolean pass/fail and a confidence score\n3. Integrate the skill into the insights:general‑task dispatch pipeline",
-      "status": "waiting-on-approval",
+      "status": "blocked",
       "priority": "low",
       "linkedTaskIds": [],
       "createdAt": "2026-12-27T08:05:08.389Z",
-      "updatedAt": "2026-12-27T08:05:08.392Z",
+      "updatedAt": "2026-12-29T08:06:57.671Z",
       "createdBy": "daemon",
-      "progressPct": 0,
-      "pendingApproval": {
-        "actionDescription": "Track a skill/playbook to write: Prompt‑alignment‑checker skill for insights:general‑task",
-        "kind": "improvement",
-        "improvement": {
-          "kind": "skill",
-          "title": "Prompt‑alignment‑checker skill for insights:general‑task",
-          "why": "Beyond deterministic checks, a reusable skill lets any flow verify that generated output respects required format and facts, directly addressing the 0.58 alignment score.",
-          "implementation": [
-            "Implement a skill that receives generated text and a JSON schema of required elements",
-            "Use IFEval internally; return a boolean pass/fail and a confidence score",
-            "Integrate the skill into the insights:general‑task dispatch pipeline"
-          ],
-          "effort": "M",
-          "payload": {
-            "files": [
-              "skills/prompt-alignment-checker.js"
-            ]
-          },
-          "reviewDate": "2026-12-27"
-        },
-        "requestedAt": "2026-12-27T08:05:08.392Z"
-      }
+      "progressPct": 0
     },
     {
       "id": "b831e90c-e0b3-4864-82d1-2d42750166cb",
