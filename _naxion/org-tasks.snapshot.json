@@ -13795,12 +13795,12 @@
       "role": "scheduler",
       "title": "World AI news — BREAKING",
       "detail": "World AI news — BREAKING",
-      "status": "blocked",
+      "status": "done",
       "priority": "normal",
       "linkedTaskIds": [],
       "jobId": "7f62ef20-c0b7-4925-baa9-1e412ec35891",
       "createdAt": "2026-12-28T08:28:45.039Z",
-      "updatedAt": "2026-12-28T09:01:27.868Z",
+      "updatedAt": "2026-12-29T07:05:45.193Z",
       "createdBy": "daemon",
       "progressPct": 0
     },
@@ -13884,6 +13884,20 @@
       "jobId": "f02ab42c-ca9e-451a-aeae-02eff3088989",
       "createdAt": "2026-12-29T06:00:10.472Z",
       "updatedAt": "2026-12-29T06:03:06.722Z",
+      "createdBy": "daemon",
+      "progressPct": 0
+    },
+    {
+      "id": "d48c1073-60a7-4d86-a80a-a31482e2db7e",
+      "role": "scheduler",
+      "title": "World AI news — BREAKING",
+      "detail": "World AI news — BREAKING",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "7683dfb1-b855-4a6d-903d-2d57806a7121",
+      "createdAt": "2026-12-29T07:00:02.006Z",
+      "updatedAt": "2026-12-29T07:05:45.189Z",
       "createdBy": "daemon",
       "progressPct": 0
     }
