@@ -13830,6 +13830,20 @@
       "updatedAt": "2026-12-28T10:00:29.251Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "035bb49b-b679-4093-969e-312623fd4c81",
+      "role": "scheduler",
+      "title": "Search the knowledge base",
+      "detail": "Search the knowledge base",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "d959b17e-fa36-464b-ad61-f7487456b31d",
+      "createdAt": "2026-12-29T05:20:05.680Z",
+      "updatedAt": "2026-12-29T05:20:05.830Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }

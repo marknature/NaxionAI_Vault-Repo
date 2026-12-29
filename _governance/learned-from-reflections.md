@@ -6,9 +6,17 @@ Auto-generated from `_naxion/reflections/*.md`. Each daily reflection's *What we
 
 ---
 
+## 2026-12-27
+
+### Went wrong
+- No failures, slow templates, or weak skill picks recorded — quiet night.
+
+### Try next
+- Re-run `POST /api/reflection/run` once the LLM backend is healthy to replace this deterministic digest with a full synthesis.
+
 ## 2026-12-21
 
 ### Try next
-- Enable peer delegation for any future high‑duration tasks to distribute load and provide redundancy.
-- Split the `innovation-scan` (760 s) into smaller sub‑tasks or run it during off‑peak hours to reduce single‑job latency.
 - Assign at least one employee to monitor the `pipeline` runs, especially the >200 s jobs.
+- Split the `innovation-scan` (760 s) into smaller sub‑tasks or run it during off‑peak hours to reduce single‑job latency.
+- Enable peer delegation for any future high‑duration tasks to distribute load and provide redundancy.
