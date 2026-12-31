@@ -13832,6 +13832,20 @@
       "updatedAt": "2026-12-29T10:30:29.805Z",
       "createdBy": "daemon",
       "progressPct": 0
+    },
+    {
+      "id": "305f72cf-48a0-45a5-aa75-a85c7df4c7b8",
+      "role": "scheduler",
+      "title": "World AI news — BREAKING",
+      "detail": "World AI news — BREAKING",
+      "status": "done",
+      "priority": "normal",
+      "linkedTaskIds": [],
+      "jobId": "53ba0d34-5d41-4d67-8559-8decb1d44367",
+      "createdAt": "2026-12-31T07:00:09.199Z",
+      "updatedAt": "2026-12-31T07:00:17.451Z",
+      "createdBy": "daemon",
+      "progressPct": 0
     }
   ]
 }
