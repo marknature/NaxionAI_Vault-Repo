@@ -5330,3 +5330,8 @@
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":500,"outputTokens":258,"costUsd":0,"ts":"2026-12-31T08:03:52.670Z"}
 {"jobId":"persona-schedule-f0dafdec","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":11635,"outputTokens":653,"costUsd":0,"ts":"2026-12-31T08:10:11.083Z"}
 {"jobId":"persona-schedule-f0dafdec","model":"gemma3:1b","backend":"ollama","profile":"extraction","inputTokens":1511,"outputTokens":57,"costUsd":0,"ts":"2026-12-31T08:10:28.031Z"}
+{"jobId":"persona-schedule-f0dafdec","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":12574,"outputTokens":889,"costUsd":0,"ts":"2026-12-31T08:18:33.164Z"}
+{"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":1080,"outputTokens":157,"costUsd":0,"ts":"2026-12-31T08:19:05.682Z"}
+{"jobId":"persona-schedule-f0dafdec","model":"gemma3:1b","backend":"ollama","profile":"extraction","inputTokens":1747,"outputTokens":51,"costUsd":0,"ts":"2026-12-31T08:19:24.871Z"}
+{"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":301,"outputTokens":250,"costUsd":0,"ts":"2026-12-31T09:09:17.193Z"}
+{"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":789,"outputTokens":91,"costUsd":0,"ts":"2026-12-31T09:09:33.957Z"}
