@@ -5344,3 +5344,4 @@
 {"jobId":"persona-schedule-0790a790","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":12022,"outputTokens":477,"costUsd":0,"ts":"2026-12-31T10:17:06.588Z"}
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":673,"outputTokens":145,"costUsd":0,"ts":"2026-12-31T10:17:33.148Z"}
 {"jobId":"persona-schedule-0790a790","model":"gemma3:1b","backend":"ollama","profile":"extraction","inputTokens":1372,"outputTokens":48,"costUsd":0,"ts":"2026-12-31T10:17:48.274Z"}
+{"jobId":"persona-schedule-adbe95e9","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":9635,"outputTokens":585,"costUsd":0,"ts":"2026-12-31T11:02:19.224Z"}
