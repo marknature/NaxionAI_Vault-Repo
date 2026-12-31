@@ -5335,3 +5335,4 @@
 {"jobId":"persona-schedule-f0dafdec","model":"gemma3:1b","backend":"ollama","profile":"extraction","inputTokens":1747,"outputTokens":51,"costUsd":0,"ts":"2026-12-31T08:19:24.871Z"}
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":301,"outputTokens":250,"costUsd":0,"ts":"2026-12-31T09:09:17.193Z"}
 {"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"synthesis","inputTokens":789,"outputTokens":91,"costUsd":0,"ts":"2026-12-31T09:09:33.957Z"}
+{"jobId":"persona-schedule-0790a790","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":145,"outputTokens":2,"costUsd":0,"ts":"2026-12-31T10:00:26.070Z"}
