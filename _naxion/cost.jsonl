@@ -5326,3 +5326,7 @@
 {"jobId":"insights:general-task-dd4d7610","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":10773,"outputTokens":342,"costUsd":0,"ts":"2026-12-31T07:05:00.892Z"}
 {"jobId":"persona-schedule-f0dafdec","model":"gemma3:1b","backend":"ollama","profile":"triage","inputTokens":139,"outputTokens":2,"costUsd":0,"ts":"2026-12-31T08:00:25.542Z"}
 {"jobId":"persona-schedule-f0dafdec","model":"gemma3:1b","backend":"ollama","profile":"planning","inputTokens":10536,"outputTokens":1006,"costUsd":0,"ts":"2026-12-31T08:01:27.772Z"}
+{"jobId":"persona-schedule-f0dafdec","model":"gemma3:1b","backend":"ollama","profile":"extraction","inputTokens":1313,"outputTokens":45,"costUsd":0,"ts":"2026-12-31T08:03:11.571Z"}
+{"jobId":"adhoc","model":"qwen2.5:3b","backend":"ollama","profile":"extraction","inputTokens":500,"outputTokens":258,"costUsd":0,"ts":"2026-12-31T08:03:52.670Z"}
+{"jobId":"persona-schedule-f0dafdec","model":"llama3.1:8b-instruct-q4_K_M","backend":"ollama","profile":"synthesis","inputTokens":11635,"outputTokens":653,"costUsd":0,"ts":"2026-12-31T08:10:11.083Z"}
+{"jobId":"persona-schedule-f0dafdec","model":"gemma3:1b","backend":"ollama","profile":"extraction","inputTokens":1511,"outputTokens":57,"costUsd":0,"ts":"2026-12-31T08:10:28.031Z"}
